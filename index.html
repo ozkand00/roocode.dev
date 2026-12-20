@@ -885,16 +885,14 @@
 
         const tokens = [];
         const aStr = String(a);
-        for (let i = 0; i < aStr.length; i++) {
-          tokens.push({ ch: aStr[i], stepAfter: i < aStr.length - 1 ? 17 : 34 });
-        }
-        tokens.push({ ch: op, stepAfter: 34 });
+        tokens.push({ ch: aStr[0], stepAfter: 18, yDir: -1 });
+        tokens.push({ ch: aStr[1], stepAfter: 34, yDir: 1 });
+        tokens.push({ ch: op, stepAfter: 34, yDir: 0 });
         const bStr = String(b);
-        for (let i = 0; i < bStr.length; i++) {
-          tokens.push({ ch: bStr[i], stepAfter: i < bStr.length - 1 ? 17 : 34 });
-        }
-        tokens.push({ ch: "=", stepAfter: 30 });
-        tokens.push({ ch: "?", stepAfter: 0 });
+        tokens.push({ ch: bStr[0], stepAfter: 18, yDir: -1 });
+        tokens.push({ ch: bStr[1], stepAfter: 34, yDir: 1 });
+        tokens.push({ ch: "=", stepAfter: 30, yDir: 0 });
+        tokens.push({ ch: "?", stepAfter: 0, yDir: 0 });
 
         const totalAdvance = tokens.reduce(function (sum, t) {
           return sum + t.stepAfter;
@@ -905,12 +903,17 @@
         const weights = ["600", "700", "800"];
         const styles = ["normal", "italic"];
         let x = startX;
-        let dir = Math.random() < 0.5 ? 1 : -1;
 
         const positions = tokens.map(function (token) {
-          const jitterX = randFloat(-5, 5);
-          const yOffset = dir * randFloat(11, 18);
-          dir = -dir;
+          const jitterX = randFloat(-2.5, 2.5);
+          let yOffset;
+          if (token.yDir === -1) {
+            yOffset = -randFloat(11, 17);
+          } else if (token.yDir === 1) {
+            yOffset = randFloat(11, 17);
+          } else {
+            yOffset = randFloat(-6, 6);
+          }
           const pos = {
             ch: token.ch,
             x: x + jitterX,
@@ -921,7 +924,7 @@
             weight: pick(weights),
             style: pick(styles)
           };
-          x += token.stepAfter + randFloat(-3, 4);
+          x += token.stepAfter + randFloat(-2, 3);
           return pos;
         });
 
