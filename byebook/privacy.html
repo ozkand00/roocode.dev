@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ByeBook — Privacy Policy</title>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #08090c;
+      --card: #141720;
+      --border: rgba(226, 232, 240, 0.14);
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --mint: #36d876;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 36px 20px 56px;
+    }
+    main { max-width: 720px; margin: 0 auto; }
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 18px;
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 14px;
+      transition: color 0.15s ease;
+    }
+    .back-link:hover { color: var(--mint); }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 30px;
+    }
+    a { color: var(--mint); }
+    h1 { margin-top: 0; font-size: 28px; }
+    h2 { margin-top: 26px; font-size: 18px; color: #ffffff; }
+    p, li { color: var(--muted); font-size: 15px; }
+    .meta { font-size: 13px; color: #64748b; margin-bottom: 20px; }
+  </style>
+</head>
+<body>
+  <main>
+    <a class="back-link" href="../">&larr; Back to roocode.dev</a>
+    <div class="card">
+      <h1>Privacy Policy</h1>
+      <div class="meta">Effective Date: December 16, 2026 &middot; ByeBook</div>
+
+      <p>
+        ByeBook is designed with a strict privacy-first architecture: your address book
+        belongs exclusively to you and is processed <strong>100% on your device</strong>.
+      </p>
+
+      <h2>1. Contacts Data (100% On-Device)</h2>
+      <p>
+        When you grant Contacts permission, ByeBook reads contact fields locally on your
+        iPhone to detect likely ghost entries, calculate cleanup statistics, and identify
+        duplicates. <strong>Your contacts, phone numbers, emails, photos, and notes are
+        never uploaded, stored, sold, or shared with external servers.</strong>
+      </p>
+      <ul>
+        <li>Swiping left places a contact in your local in-app Safe Archive without deleting it from Apple Contacts.</li>
+        <li>A contact is deleted from Apple Contacts only when you explicitly confirm deletion inside the Archive or Duplicate resolution view.</li>
+      </ul>
+
+      <h2>2. Local Storage &amp; Notifications</h2>
+      <p>
+        Your archive queue, kept decisions, reminders, language preference, and daily swipe
+        counts are saved locally on your device. If you create a contact reminder, ByeBook
+        schedules a local iOS notification on your device.
+      </p>
+
+      <h2>3. In-App Purchases &amp; Subscriptions</h2>
+      <p>
+        Payments for ByeBook Pro are processed directly by Apple via StoreKit. We use
+        Superwall to present paywalls and verify active subscription entitlements using
+        anonymous app user identifiers and StoreKit purchase receipts. No contact data
+        is ever shared with Superwall or payment processors.
+      </p>
+
+      <h2>4. Third-Party Links</h2>
+      <p>
+        Optional quick actions allow you to call, message, or open WhatsApp for a contact.
+        Those actions hand off directly to Apple Phone, Messages, or WhatsApp on your device
+        under their respective privacy policies.
+      </p>
+
+      <h2>5. Contact Us</h2>
+      <p>
+        If you have any questions about privacy, reach us anytime at
+        <a href="mailto:info@roocode.dev">info@roocode.dev</a>.
+      </p>
+    </div>
+  </main>
+</body>
+</html>
