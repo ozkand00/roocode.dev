@@ -1060,28 +1060,21 @@
         }, 15000);
 
         try {
-          const response = await fetch("https://formsubmit.co/ajax/info@roocode.dev", {
+          const params = new URLSearchParams();
+          params.set("name", name);
+          params.set("email", email);
+          params.set("message", message);
+          params.set("_subject", "New message from roocode.dev");
+          params.set("_template", "table");
+          params.set("_captcha", "false");
+
+          await fetch("https://formsubmit.co/info@roocode.dev", {
             method: "POST",
+            mode: "no-cors",
             referrerPolicy: "origin",
             signal: controller.signal,
-            headers: {
-              "Content-Type": "application/json",
-              "Accept": "application/json"
-            },
-            body: JSON.stringify({
-              name: name,
-              email: email,
-              message: message,
-              _subject: "New message from roocode.dev",
-              _template: "table",
-              _captcha: "false"
-            })
+            body: params
           });
-
-          const data = await response.json().catch(function () { return {}; });
-          if (!response.ok || data.success === "false") {
-            throw new Error(data.message || "Request failed");
-          }
 
           form.reset();
           drawCaptcha();
