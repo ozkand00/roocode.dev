@@ -2,7 +2,7 @@
   <rect width="1600" height="900" fill="#08090d" />
 
   <!-- Subtle architectural grid -->
-  <g stroke="rgba(255,255,255,0.045)" stroke-width="1">
+  <g stroke="rgba(255,255,255,0.075)" stroke-width="1">
     <line x1="0" y1="150" x2="1600" y2="150" />
     <line x1="0" y1="300" x2="1600" y2="300" />
     <line x1="0" y1="450" x2="1600" y2="450" />
@@ -18,65 +18,65 @@
   </g>
 
   <!-- Large flat geometric panels (Bauhaus / modular UI blocks) -->
-  <rect x="60" y="70" width="310" height="230" fill="#10141f" stroke="rgba(255,255,255,0.08)" stroke-width="1.5" />
+  <rect x="60" y="70" width="310" height="230" fill="#10141f" stroke="rgba(255,255,255,0.15)" stroke-width="1.5" />
   <rect x="60" y="70" width="310" height="28" fill="#161b29" />
-  <circle cx="82" cy="84" r="4" fill="#36d876" fill-opacity="0.85" />
-  <circle cx="98" cy="84" r="4" fill="#d9ff00" fill-opacity="0.65" />
-  <circle cx="114" cy="84" r="4" fill="#38bdf8" fill-opacity="0.65" />
+  <circle cx="82" cy="84" r="4" fill="#36d876" fill-opacity="0.95" />
+  <circle cx="98" cy="84" r="4" fill="#d9ff00" fill-opacity="0.85" />
+  <circle cx="114" cy="84" r="4" fill="#38bdf8" fill-opacity="0.85" />
 
   <!-- Flat code line bars inside top-left panel -->
-  <rect x="86" y="122" width="118" height="8" fill="#252c40" />
-  <rect x="214" y="122" width="64" height="8" fill="#36d876" fill-opacity="0.45" />
-  <rect x="108" y="148" width="180" height="8" fill="#1e2436" />
-  <rect x="108" y="174" width="92" height="8" fill="#38bdf8" fill-opacity="0.4" />
-  <rect x="210" y="174" width="112" height="8" fill="#1e2436" />
-  <rect x="108" y="200" width="144" height="8" fill="#1e2436" />
-  <rect x="86" y="226" width="76" height="8" fill="#d9ff00" fill-opacity="0.38" />
-  <rect x="86" y="256" width="210" height="8" fill="#1b2131" />
+  <rect x="86" y="122" width="118" height="8" fill="#2c354c" />
+  <rect x="214" y="122" width="64" height="8" fill="#36d876" fill-opacity="0.68" />
+  <rect x="108" y="148" width="180" height="8" fill="#252d42" />
+  <rect x="108" y="174" width="92" height="8" fill="#38bdf8" fill-opacity="0.62" />
+  <rect x="210" y="174" width="112" height="8" fill="#252d42" />
+  <rect x="108" y="200" width="144" height="8" fill="#252d42" />
+  <rect x="86" y="226" width="76" height="8" fill="#d9ff00" fill-opacity="0.58" />
+  <rect x="86" y="256" width="210" height="8" fill="#232a3e" />
 
   <!-- Quarter-circle geometric accent bottom-left -->
-  <path d="M0,900 L0,560 A340,340 0 0,1 340,900 Z" fill="#111622" />
-  <path d="M0,900 L0,690 A210,210 0 0,1 210,900 Z" fill="#182032" />
-  <path d="M120,900 A180,180 0 0,1 300,720" fill="none" stroke="#36d876" stroke-opacity="0.45" stroke-width="2" />
+  <path d="M0,900 L0,560 A340,340 0 0,1 340,900 Z" fill="#131928" />
+  <path d="M0,900 L0,690 A210,210 0 0,1 210,900 Z" fill="#1c253b" />
+  <path d="M120,900 A180,180 0 0,1 300,720" fill="none" stroke="#36d876" stroke-opacity="0.68" stroke-width="2.2" />
 
   <!-- Bold flat angular brackets < / > -->
   <g fill="none" stroke-linecap="square" stroke-linejoin="miter">
     <!-- Left large < -->
-    <polyline points="290,410 190,480 290,550" stroke="#1e2538" stroke-width="18" />
-    <polyline points="290,410 190,480 290,550" stroke="#38bdf8" stroke-opacity="0.32" stroke-width="2" />
+    <polyline points="290,410 190,480 290,550" stroke="#242d44" stroke-width="18" />
+    <polyline points="290,410 190,480 290,550" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="2.2" />
     <!-- Center-right slash / -->
-    <line x1="870" y1="680" x2="960" y2="210" stroke="#161b2a" stroke-width="22" />
-    <line x1="870" y1="680" x2="960" y2="210" stroke="#d9ff00" stroke-opacity="0.28" stroke-width="2" />
+    <line x1="870" y1="680" x2="960" y2="210" stroke="#1e2538" stroke-width="22" />
+    <line x1="870" y1="680" x2="960" y2="210" stroke="#d9ff00" stroke-opacity="0.5" stroke-width="2.2" />
     <!-- Right large > -->
-    <polyline points="1290,340 1410,450 1290,560" stroke="#1d2436" stroke-width="20" />
-    <polyline points="1290,340 1410,450 1290,560" stroke="#36d876" stroke-opacity="0.4" stroke-width="2" />
+    <polyline points="1290,340 1410,450 1290,560" stroke="#232b40" stroke-width="20" />
+    <polyline points="1290,340 1410,450 1290,560" stroke="#36d876" stroke-opacity="0.62" stroke-width="2.2" />
   </g>
 
   <!-- Isometric-style flat stacked blocks (top right) -->
   <g>
-    <polygon points="1210,120 1350,60 1490,120 1350,180" fill="#181f30" stroke="rgba(255,255,255,0.08)" stroke-width="1.5" />
-    <polygon points="1210,120 1350,180 1350,275 1210,215" fill="#111623" stroke="rgba(255,255,255,0.07)" stroke-width="1.5" />
-    <polygon points="1490,120 1350,180 1350,275 1490,215" fill="#141a29" stroke="rgba(255,255,255,0.07)" stroke-width="1.5" />
+    <polygon points="1210,120 1350,60 1490,120 1350,180" fill="#1d253a" stroke="rgba(255,255,255,0.16)" stroke-width="1.5" />
+    <polygon points="1210,120 1350,180 1350,275 1210,215" fill="#141a2a" stroke="rgba(255,255,255,0.14)" stroke-width="1.5" />
+    <polygon points="1490,120 1350,180 1350,275 1490,215" fill="#181f32" stroke="rgba(255,255,255,0.14)" stroke-width="1.5" />
     <!-- Top accent diamond -->
-    <polygon points="1310,120 1350,103 1390,120 1350,137" fill="#36d876" fill-opacity="0.48" />
+    <polygon points="1310,120 1350,103 1390,120 1350,137" fill="#36d876" fill-opacity="0.7" />
   </g>
 
   <!-- Modular bottom-right terminal card -->
-  <rect x="1150" y="610" width="380" height="220" fill="#0e121c" stroke="rgba(255,255,255,0.09)" stroke-width="1.5" />
-  <rect x="1150" y="610" width="380" height="26" fill="#161b29" />
-  <rect x="1174" y="660" width="18" height="4" fill="#36d876" fill-opacity="0.7" />
-  <rect x="1202" y="660" width="150" height="4" fill="#2b3348" />
-  <rect x="1174" y="688" width="240" height="4" fill="#202739" />
-  <rect x="1174" y="716" width="110" height="4" fill="#38bdf8" fill-opacity="0.45" />
-  <rect x="1294" y="716" width="90" height="4" fill="#202739" />
-  <rect x="1174" y="744" width="195" height="4" fill="#202739" />
-  <rect x="1174" y="772" width="14" height="18" fill="#d9ff00" fill-opacity="0.55" />
+  <rect x="1150" y="610" width="380" height="220" fill="#111622" stroke="rgba(255,255,255,0.16)" stroke-width="1.5" />
+  <rect x="1150" y="610" width="380" height="26" fill="#1b2133" />
+  <rect x="1174" y="660" width="18" height="4" fill="#36d876" fill-opacity="0.88" />
+  <rect x="1202" y="660" width="150" height="4" fill="#343e59" />
+  <rect x="1174" y="688" width="240" height="4" fill="#283148" />
+  <rect x="1174" y="716" width="110" height="4" fill="#38bdf8" fill-opacity="0.68" />
+  <rect x="1294" y="716" width="90" height="4" fill="#283148" />
+  <rect x="1174" y="744" width="195" height="4" fill="#283148" />
+  <rect x="1174" y="772" width="14" height="18" fill="#d9ff00" fill-opacity="0.75" />
 
   <!-- Subtle diagonal geometric accent band -->
-  <polygon points="520,0 640,0 410,900 290,900" fill="rgba(255,255,255,0.018)" />
+  <polygon points="520,0 640,0 410,900 290,900" fill="rgba(255,255,255,0.03)" />
 
   <!-- Node-and-edge orthogonal circuit / architecture diagram -->
-  <g fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="1.5">
+  <g fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="1.6">
     <polyline points="370,185 510,185 510,95 720,95" />
     <polyline points="600,750 800,750 800,660 1000,660 1000,710 1150,710" />
     <polyline points="1000,200 1130,200 1130,300 1240,300" />
@@ -85,22 +85,22 @@
 
   <!-- Geometric nodes -->
   <g>
-    <rect x="502" y="177" width="16" height="16" fill="#08090d" stroke="#36d876" stroke-opacity="0.6" stroke-width="2" />
-    <circle cx="720" cy="95" r="7" fill="#38bdf8" fill-opacity="0.55" />
-    <circle cx="600" cy="750" r="8" fill="#08090d" stroke="#d9ff00" stroke-opacity="0.55" stroke-width="2" />
-    <rect x="992" y="652" width="16" height="16" fill="#36d876" fill-opacity="0.48" />
-    <circle cx="1130" cy="200" r="6" fill="#d9ff00" fill-opacity="0.5" />
-    <rect x="473" y="673" width="14" height="14" fill="#38bdf8" fill-opacity="0.42" />
+    <rect x="502" y="177" width="16" height="16" fill="#08090d" stroke="#36d876" stroke-opacity="0.82" stroke-width="2" />
+    <circle cx="720" cy="95" r="7" fill="#38bdf8" fill-opacity="0.76" />
+    <circle cx="600" cy="750" r="8" fill="#08090d" stroke="#d9ff00" stroke-opacity="0.78" stroke-width="2" />
+    <rect x="992" y="652" width="16" height="16" fill="#36d876" fill-opacity="0.7" />
+    <circle cx="1130" cy="200" r="6" fill="#d9ff00" fill-opacity="0.72" />
+    <rect x="473" y="673" width="14" height="14" fill="#38bdf8" fill-opacity="0.65" />
   </g>
 
   <!-- Minimal floating square accents & crosshairs -->
   <g>
-    <rect x="640" y="160" width="44" height="44" fill="#131927" stroke="rgba(255,255,255,0.08)" stroke-width="1" />
-    <rect x="1030" y="420" width="64" height="64" fill="none" stroke="rgba(56,189,248,0.28)" stroke-width="1.5" />
-    <rect x="1050" y="440" width="24" height="24" fill="#36d876" fill-opacity="0.24" />
-    <circle cx="615" cy="465" r="95" fill="none" stroke="rgba(255,255,255,0.055)" stroke-width="1.5" stroke-dasharray="6 10" />
-    <circle cx="1480" cy="430" r="46" fill="none" stroke="rgba(217,255,0,0.22)" stroke-width="1.5" />
-    <g stroke="rgba(255,255,255,0.18)" stroke-width="1.5">
+    <rect x="640" y="160" width="44" height="44" fill="#171e30" stroke="rgba(255,255,255,0.16)" stroke-width="1.2" />
+    <rect x="1030" y="420" width="64" height="64" fill="none" stroke="rgba(56,189,248,0.48)" stroke-width="1.6" />
+    <rect x="1050" y="440" width="24" height="24" fill="#36d876" fill-opacity="0.45" />
+    <circle cx="615" cy="465" r="95" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="1.6" stroke-dasharray="6 10" />
+    <circle cx="1480" cy="430" r="46" fill="none" stroke="rgba(217,255,0,0.4)" stroke-width="1.6" />
+    <g stroke="rgba(255,255,255,0.32)" stroke-width="1.6">
       <line x1="792" y1="300" x2="808" y2="300" />
       <line x1="800" y1="292" x2="800" y2="308" />
       <line x1="392" y1="750" x2="408" y2="750" />
