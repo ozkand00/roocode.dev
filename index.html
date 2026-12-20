@@ -868,13 +868,13 @@
         const isAdd = Math.random() < 0.5;
         let a, b, op;
         if (isAdd) {
-          a = randInt(2, 9);
-          b = randInt(1, 9);
+          a = randInt(10, 49);
+          b = randInt(10, 49);
           op = "+";
           expectedAnswer = a + b;
         } else {
-          a = randInt(5, 12);
-          b = randInt(1, a - 1);
+          a = randInt(25, 69);
+          b = randInt(10, a - 10);
           op = "\u2212";
           expectedAnswer = a - b;
         }
@@ -882,11 +882,14 @@
         const tokens = [];
         const aStr = String(a);
         for (let i = 0; i < aStr.length; i++) {
-          tokens.push({ ch: aStr[i], stepAfter: i < aStr.length - 1 ? 18 : 34 });
+          tokens.push({ ch: aStr[i], stepAfter: i < aStr.length - 1 ? 17 : 34 });
         }
         tokens.push({ ch: op, stepAfter: 34 });
-        tokens.push({ ch: String(b), stepAfter: 34 });
-        tokens.push({ ch: "=", stepAfter: 32 });
+        const bStr = String(b);
+        for (let i = 0; i < bStr.length; i++) {
+          tokens.push({ ch: bStr[i], stepAfter: i < bStr.length - 1 ? 17 : 34 });
+        }
+        tokens.push({ ch: "=", stepAfter: 30 });
         tokens.push({ ch: "?", stepAfter: 0 });
 
         const totalAdvance = tokens.reduce(function (sum, t) {
