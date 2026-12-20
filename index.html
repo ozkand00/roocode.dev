@@ -730,11 +730,7 @@
         </div>
 
         <div class="form-panel">
-          <form id="contact-form" action="https://formsubmit.co/info@roocode.dev" method="POST" novalidate>
-            <input type="hidden" name="_subject" value="New message from roocode.dev" />
-            <input type="hidden" name="_template" value="table" />
-            <input type="hidden" name="_captcha" value="false" />
-            <input type="hidden" name="_next" value="https://roocode.dev/?sent=1#contact" />
+          <form id="contact-form" novalidate>
             <div class="field-row">
               <div class="field">
                 <label for="name">Name</label>
@@ -1013,19 +1009,12 @@
         captchaInput.focus();
       });
 
-      if (new URLSearchParams(window.location.search).get("sent") === "1") {
-        setStatus("Thanks! Your message has been sent.", "success");
-        window.history.replaceState(null, "", window.location.pathname + "#contact");
-      }
+      form.addEventListener("submit", async function (event) {
+        event.preventDefault();
 
-      form.addEventListener("submit", function (event) {
-        if (honeyInput.value.trim() !== "") {
-          event.preventDefault();
-          return;
-        }
+        if (honeyInput.value.trim() !== "") return;
 
         if (Date.now() - pageLoadedAt < 2000) {
-          event.preventDefault();
           setStatus("Please wait a moment and try again.", "error");
           return;
         }
@@ -1036,13 +1025,11 @@
         const rawAnswer = captchaInput.value.trim();
 
         if (!name || !email || !message) {
-          event.preventDefault();
           setStatus("Please fill in your name, email, and message.", "error");
           return;
         }
 
         if (!emailInput.checkValidity()) {
-          event.preventDefault();
           setStatus("Please enter a valid email address.", "error");
           emailInput.focus();
           return;
@@ -1050,7 +1037,6 @@
 
         const parsedAnswer = parseInt(rawAnswer, 10);
         if (!/^\d+$/.test(rawAnswer) || parsedAnswer !== expectedAnswer) {
-          event.preventDefault();
           setStatus("Incorrect verification answer. Please try the new challenge.", "error");
           drawCaptcha();
           captchaInput.value = "";
@@ -1058,11 +1044,57 @@
           return;
         }
 
+        submitBtn.disabled = true;
+        submitBtn.textContent = "Sending...";
         setStatus("Sending your message...", "");
-        setTimeout(function () {
-          submitBtn.disabled = true;
-          submitBtn.textContent = "Sending...";
-        }, 0);
+
+        const mailtoFallback =
+          "mailto:info@roocode.dev?subject=" +
+          encodeURIComponent("Message from " + name + " (roocode.dev)") +
+          "&body=" +
+          encodeURIComponent(message + "\n\nFrom: " + name + " <" + email + ">");
+
+        const controller = new AbortController();
+        const timeoutId = setTimeout(function () {
+          controller.abort();
+        }, 15000);
+
+        try {
+          const response = await fetch("https://formsubmit.co/ajax/info@roocode.dev", {
+            method: "POST",
+            referrerPolicy: "origin",
+            signal: controller.signal,
+            headers: {
+              "Content-Type": "application/json",
+              "Accept": "application/json"
+            },
+            body: JSON.stringify({
+              name: name,
+              email: email,
+              message: message,
+              _subject: "New message from roocode.dev",
+              _template: "table",
+              _captcha: "false"
+            })
+          });
+
+          const data = await response.json().catch(function () { return {}; });
+          if (!response.ok || data.success === "false") {
+            throw new Error(data.message || "Request failed");
+          }
+
+          form.reset();
+          drawCaptcha();
+          setStatus("Thanks! Your message has been sent.", "success");
+        } catch (err) {
+          drawCaptcha();
+          captchaInput.value = "";
+          setStatus("Could not send right now.", "error", mailtoFallback);
+        } finally {
+          clearTimeout(timeoutId);
+          submitBtn.disabled = false;
+          submitBtn.textContent = "Send Message";
+        }
       });
 
       drawCaptcha();
