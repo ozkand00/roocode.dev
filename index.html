@@ -181,15 +181,15 @@
     }
 
     .hero-bg-base {
-      filter: grayscale(100%) brightness(0.52) contrast(1.08);
+      filter: grayscale(100%) brightness(0.92) contrast(1.22);
     }
 
     .hero-bg-color {
       opacity: 0;
       transition: opacity 0.35s ease;
-      filter: brightness(1.08) saturate(1.25);
-      -webkit-mask-image: radial-gradient(240px circle at var(--mx, 50%) var(--my, 50%), #000 0%, rgba(0,0,0,0.45) 48%, transparent 75%);
-      mask-image: radial-gradient(240px circle at var(--mx, 50%) var(--my, 50%), #000 0%, rgba(0,0,0,0.45) 48%, transparent 75%);
+      filter: brightness(1.28) saturate(1.4) contrast(1.1);
+      -webkit-mask-image: radial-gradient(300px circle at var(--mx, 50%) var(--my, 50%), #000 0%, rgba(0,0,0,0.48) 50%, transparent 76%);
+      mask-image: radial-gradient(300px circle at var(--mx, 50%) var(--my, 50%), #000 0%, rgba(0,0,0,0.48) 50%, transparent 76%);
     }
 
     .hero.is-hovering .hero-bg-color {
@@ -199,7 +199,7 @@
     .hero-vignette {
       position: absolute;
       inset: 0;
-      background: radial-gradient(ellipse at center, rgba(7, 8, 11, 0.25) 0%, rgba(7, 8, 11, 0.82) 100%);
+      background: radial-gradient(ellipse at center, rgba(7, 8, 11, 0.14) 0%, rgba(7, 8, 11, 0.65) 100%);
       pointer-events: none;
     }
 
@@ -230,23 +230,6 @@
       align-items: center;
       justify-content: center;
       gap: 14px;
-    }
-
-    .hero-hint {
-      position: absolute;
-      right: 24px;
-      bottom: 20px;
-      z-index: 2;
-      font-size: 10px;
-      font-weight: 600;
-      letter-spacing: 0.22em;
-      text-transform: uppercase;
-      color: rgba(255, 255, 255, 0.35);
-      pointer-events: none;
-    }
-
-    @media (hover: none) {
-      .hero-hint { display: none; }
     }
 
     /* Editorial Quote Strip */
@@ -289,61 +272,22 @@
     }
 
     .app-media {
-      position: relative;
       display: flex;
       align-items: center;
       justify-content: center;
+      padding: 20px;
       background: #0a0c12;
       border-right: 1px solid var(--border);
-      aspect-ratio: 1 / 1;
       overflow: hidden;
-      cursor: pointer;
     }
 
     .app-media img {
-      position: absolute;
-      inset: 0;
+      display: block;
       width: 100%;
-      height: 100%;
-      object-fit: cover;
-      transition: opacity 0.28s ease, transform 0.4s ease;
+      height: auto;
+      max-height: 460px;
+      object-fit: contain;
     }
-
-    .app-media img.logo-gif {
-      opacity: 0;
-    }
-
-    .app-media:hover img.logo-gif,
-    .app-media.is-animated img.logo-gif {
-      opacity: 1;
-    }
-
-    .app-media:hover img.logo-static,
-    .app-media.is-animated img.logo-static {
-      opacity: 0;
-    }
-
-    .media-tag {
-      position: absolute;
-      left: 16px;
-      bottom: 16px;
-      z-index: 2;
-      padding: 5px 10px;
-      background: rgba(7, 8, 11, 0.78);
-      border: 1px solid rgba(255, 255, 255, 0.18);
-      font-size: 10px;
-      font-weight: 700;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
-      color: #e2e8f0;
-      pointer-events: none;
-    }
-
-    .media-tag .state-active { display: none; }
-    .app-media:hover .media-tag .state-idle,
-    .app-media.is-animated .media-tag .state-idle { display: none; }
-    .app-media:hover .media-tag .state-active,
-    .app-media.is-animated .media-tag .state-active { display: inline; color: var(--accent); }
 
     .app-info {
       display: flex;
@@ -433,7 +377,7 @@
       background-image: url("./bg-dev.svg");
       background-size: cover;
       background-position: bottom center;
-      filter: grayscale(100%) brightness(0.28);
+      filter: grayscale(100%) brightness(0.45);
       opacity: 0.85;
       pointer-events: none;
     }
@@ -672,7 +616,6 @@
       .app-media {
         border-right: none;
         border-bottom: 1px solid var(--border);
-        aspect-ratio: 4 / 3;
       }
       .app-info {
         padding: 32px 24px;
@@ -698,7 +641,7 @@
 <body>
   <header class="topbar">
     <div class="container nav">
-      <a class="wordmark" href="#home">ROOCODE<span>.</span></a>
+      <a class="wordmark" href="#home">ROOCODE<span>.</span>DEV</a>
       <nav class="nav-links" aria-label="Primary">
         <a href="#home">Home</a>
         <a href="#apps">Apps</a>
@@ -716,19 +659,18 @@
         <span class="eyebrow">ROOCODE &middot; Independent Developer Group</span>
         <h1 class="display-title">Code that stays<br />out of your way.</h1>
         <p class="hero-sub">
-          A small independent developer group crafting fast, focused software.
+          An independent developer group crafting fast, focused software.
         </p>
         <div class="hero-cta">
           <a class="btn btn-solid" href="#apps">Explore Apps</a>
           <a class="btn btn-outline" href="#contact">Get in Touch</a>
         </div>
       </div>
-      <span class="hero-hint" aria-hidden="true">Move cursor to reveal</span>
     </section>
 
     <section class="quote-band" aria-label="Philosophy">
       <div class="container">
-        <blockquote>&ldquo;Simple tools, thoughtfully engineered &mdash; built to feel effortless.&rdquo;</blockquote>
+        <blockquote>&ldquo;Simple tools, thoughtfully engineered<br />built to feel effortless.&rdquo;</blockquote>
       </div>
     </section>
 
@@ -740,13 +682,8 @@
         </div>
 
         <article class="app-showcase">
-          <div id="byebook-media" class="app-media" role="button" tabindex="0" aria-label="Toggle ByeBook logo animation">
-            <img class="logo-static" src="./byebook/logo.png" alt="ByeBook app logo" />
-            <img class="logo-gif" src="./byebook/gif_logo.gif" alt="ByeBook animated logo" loading="lazy" />
-            <span class="media-tag">
-              <span class="state-idle">Hover to animate</span>
-              <span class="state-active">Animated</span>
-            </span>
+          <div class="app-media">
+            <img src="./byebook/gif_logo.gif" alt="ByeBook animated logo" />
           </div>
 
           <div class="app-info">
@@ -838,11 +775,10 @@
 
   <footer>
     <div class="container footer-inner">
-      <a class="wordmark" href="#home">ROOCODE<span>.</span></a>
+      <a class="wordmark" href="#home">ROOCODE<span>.</span>DEV</a>
       <div class="footer-meta">
         <span>&copy; 2026 roocode.dev</span>
         <a href="mailto:info@roocode.dev">info@roocode.dev</a>
-        <a href="./byebook/privacy.html">ByeBook Privacy</a>
       </div>
     </div>
   </footer>
@@ -863,20 +799,6 @@
         });
         hero.addEventListener("pointerleave", function () {
           hero.classList.remove("is-hovering");
-        });
-      }
-
-      // Tap/click toggle for ByeBook logo animation on touch & keyboard
-      const mediaCard = document.getElementById("byebook-media");
-      if (mediaCard) {
-        mediaCard.addEventListener("click", function () {
-          mediaCard.classList.toggle("is-animated");
-        });
-        mediaCard.addEventListener("keydown", function (e) {
-          if (e.key === "Enter" || e.key === " ") {
-            e.preventDefault();
-            mediaCard.classList.toggle("is-animated");
-          }
         });
       }
 
