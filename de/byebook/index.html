@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ByeBook für iOS — iPhone-Kontakte per Wischen aufräumen (100 % lokal)</title>
+  <meta name="description" content="Räume chaotische iPhone-Kontakte schnell per Wischgeste auf. Safe Archive schützt vor versehentlichem Löschen, Duplikate werden gebündelt und alles bleibt lokal auf deinem Gerät. iOS 16.4+." />
+  <link rel="canonical" href="https://roocode.dev/de/byebook/" />
+  <link rel="alternate" hreflang="en" href="https://roocode.dev/byebook/" />
+  <link rel="alternate" hreflang="es" href="https://roocode.dev/es/byebook/" />
+  <link rel="alternate" hreflang="de" href="https://roocode.dev/de/byebook/" />
+  <link rel="alternate" hreflang="x-default" href="https://roocode.dev/byebook/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="roocode.dev" />
+  <meta property="og:title" content="ByeBook für iOS — iPhone-Kontakte per Wischen aufräumen" />
+  <meta property="og:description" content="100 % lokaler iPhone-Kontakte-Cleaner mit Safe Archive, Duplikat-Karte, Damage Index und Erinnerungen. Bald für iOS 16.4+." />
+  <meta property="og:url" content="https://roocode.dev/de/byebook/" />
+  <meta property="og:image" content="https://roocode.dev/byebook/og-byebook.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="de_DE" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="ByeBook für iOS — iPhone-Kontakte per Wischen aufräumen" />
+  <meta name="twitter:description" content="Safe Archive, Duplikate, Damage Index und lokale Erinnerungen — 100 % auf deinem iPhone." />
+  <meta name="twitter:image" content="https://roocode.dev/byebook/og-byebook.png" />
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "ByeBook",
+        "operatingSystem": "iOS 16.4+",
+        "applicationCategory": "UtilitiesApplication",
+        "url": "https://roocode.dev/de/byebook/",
+        "image": "https://roocode.dev/byebook/og-byebook.png",
+        "description": "ByeBook ist ein 100 % lokaler iPhone-Kontakte-Cleaner von roocode.dev. Wische alte Nummern ins Safe Archive, entferne Duplikate mit einem Tipp, setze lokale Erinnerungen und verfolge deinen Damage Index.",
+        "publisher": { "@type": "Organization", "name": "roocode.dev", "url": "https://roocode.dev/", "email": "info@roocode.dev" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "roocode.dev", "item": "https://roocode.dev/de/" },
+          { "@type": "ListItem", "position": 2, "name": "ByeBook", "item": "https://roocode.dev/de/byebook/" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Wie räumt ByeBook iPhone-Kontakte auf, ohne jemanden versehentlich zu löschen?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Ein Wisch nach links löscht niemanden sofort aus Apple Kontakte. Der Eintrag landet im lokalen Safe Archive von ByeBook, wo du suchen, nach All, Ghost oder Safe filtern, einzeln oder gebündelt wiederherstellen und erst per Delete Forever endgültig löschen kannst." }
+          },
+          {
+            "@type": "Question",
+            "name": "Lädt ByeBook meine Kontakte auf einen Server hoch?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Nein. Scan, Ghost Score und Stay Score, Kategorisierung und Duplikaterkennung laufen zu 100 % lokal auf deinem iPhone. Deine Nummern, E-Mails, Fotos und Notizen werden niemals hochgeladen, gespeichert, verkauft oder geteilt." }
+          },
+          {
+            "@type": "Question",
+            "name": "Findet ByeBook doppelte Kontakte zwischen iCloud und Google?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Ja. Mit vollem Kontaktzugriff bündelt ByeBook Einträge mit derselben Telefonnummer oder demselben Namen in einer Duplikat-Karte, markiert den vollständigsten Eintrag mit Best und löscht überflüssige Kopien mit einem Tipp." }
+          },
+          {
+            "@type": "Question",
+            "name": "Welche iOS-Version braucht ByeBook?",
+            "acceptedAnswer": { "@type": "Answer", "text": "ByeBook benötigt ein iPhone mit iOS 16.4 oder neuer und erscheint zuerst im Apple App Store." }
+          },
+          {
+            "@type": "Question",
+            "name": "Was sind Damage Index und Ghost Score?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Der Damage Index ist ein Halbkreis-Tacho, der dein Adressbuch nach Ghost, Incomplete und Real Ones aufschlüsselt. Ghost Score % und Stay Score % werden lokal berechnet — anhand von fehlendem Nachnamen, E-Mail oder Foto sowie Kategoriehinweisen." }
+          },
+          {
+            "@type": "Question",
+            "name": "Gibt es ByeBook für Android?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Aktuell nicht. Die erste Version von ByeBook entsteht gezielt für das iPhone (iOS 16.4+) im App Store." }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { color-scheme: dark; --bg: #0C0E13; --card: #141821; --border: rgba(255, 255, 255, 0.1); --text: #F8FAFC; --muted: #9AA6B8; --subtle: #64748B; --lime: #D9FF00; --green: #36D876; --pink: #FF3B6B; --purple: #A855F7; --serif: "Playfair Display", Georgia, serif; --sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; font-family: var(--sans); background: var(--bg); color: var(--text); line-height: 1.65; -webkit-font-smoothing: antialiased; }
+    .container { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+    .topbar { position: sticky; top: 0; z-index: 40; background: rgba(12, 14, 19, 0.88); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border); }
+    .nav { height: 66px; display: flex; align-items: center; justify-content: space-between; gap: 18px; }
+    .brand { text-decoration: none; color: var(--text); font-weight: 800; font-size: 16px; letter-spacing: 0.06em; text-transform: uppercase; white-space: nowrap; }
+    .brand span { color: var(--green); }
+    .nav-right { display: flex; align-items: center; gap: 22px; }
+    .nav-links { display: flex; align-items: center; gap: 20px; }
+    .nav-links a { color: var(--muted); text-decoration: none; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; }
+    .nav-links a:hover { color: var(--text); }
+    .lang { display: inline-flex; gap: 6px; padding-left: 14px; border-left: 1px solid var(--border); font-size: 11px; font-weight: 700; }
+    .lang a { color: var(--subtle); text-decoration: none; padding: 2px 5px; }
+    .lang strong { color: var(--lime); padding: 2px 5px; }
+    .hero { padding: 72px 0 64px; border-bottom: 1px solid var(--border); background: radial-gradient(600px 320px at 85% 20%, rgba(217, 255, 0, 0.07), transparent 65%), radial-gradient(500px 320px at 10% 70%, rgba(168, 85, 247, 0.08), transparent 65%), var(--bg); }
+    .hero-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 48px; align-items: center; }
+    .badges { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 20px; }
+    .badge { padding: 5px 12px; border-radius: 999px; font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; border: 1px solid var(--border); color: var(--muted); }
+    .badge.lime { color: var(--lime); border-color: rgba(217, 255, 0, 0.35); background: rgba(217, 255, 0, 0.08); }
+    .badge.green { color: var(--green); border-color: rgba(54, 216, 118, 0.35); background: rgba(54, 216, 118, 0.08); }
+    h1 { margin: 0 0 18px; font-family: var(--serif); font-size: clamp(34px, 5vw, 54px); line-height: 1.12; }
+    h1 em { color: var(--lime); font-style: italic; }
+    .lead { margin: 0 0 28px; color: #C5D0DF; font-size: 17px; max-width: 560px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; padding: 12px 22px; border-radius: 999px; font-size: 13px; font-weight: 700; text-decoration: none; }
+    .btn-primary { background: var(--lime); color: #0C0E13; }
+    .btn-ghost { border: 1px solid rgba(255, 255, 255, 0.24); color: var(--text); }
+    .hero-media { background: #090B0F; border: 1px solid var(--border); border-radius: 26px; padding: 20px; display: flex; align-items: center; justify-content: center; }
+    .hero-media img { display: block; width: 100%; height: auto; max-height: 400px; object-fit: contain; border-radius: 14px; }
+    section { padding: 72px 0; border-bottom: 1px solid var(--border); }
+    .section-eyebrow { font-size: 11px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--lime); margin-bottom: 10px; display: block; }
+    h2 { margin: 0 0 14px; font-family: var(--serif); font-size: clamp(28px, 4vw, 40px); line-height: 1.18; }
+    .section-sub { margin: 0 0 36px; max-width: 640px; color: var(--muted); font-size: 15px; }
+    .features-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+    .feature-card { background: var(--card); border: 1px solid var(--border); border-radius: 20px; padding: 28px; }
+    .chip { display: inline-block; padding: 4px 10px; border-radius: 999px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 14px; }
+    .chip.pink { color: var(--pink); background: rgba(255, 59, 107, 0.12); border: 1px solid rgba(255, 59, 107, 0.3); }
+    .chip.purple { color: var(--purple); background: rgba(168, 85, 247, 0.12); border: 1px solid rgba(168, 85, 247, 0.3); }
+    .chip.green { color: var(--green); background: rgba(54, 216, 118, 0.12); border: 1px solid rgba(54, 216, 118, 0.3); }
+    .chip.lime { color: var(--lime); background: rgba(217, 255, 0, 0.1); border: 1px solid rgba(217, 255, 0, 0.3); }
+    .feature-card h3 { margin: 0 0 10px; font-size: 20px; }
+    .feature-card p { margin: 0 0 12px; color: var(--muted); font-size: 14.5px; }
+    .feature-card ul { margin: 0; padding-left: 18px; color: #C5D0DF; font-size: 14px; }
+    .feature-card li { margin-bottom: 6px; }
+    .privacy-box { background: linear-gradient(135deg, rgba(54, 216, 118, 0.09), rgba(20, 24, 33, 0.95)); border: 1px solid rgba(54, 216, 118, 0.32); border-radius: 22px; padding: 34px; }
+    .privacy-box p { margin: 0 0 14px; color: #CBD5E1; max-width: 720px; }
+    .faq-list { display: grid; gap: 14px; }
+    .faq-item { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 22px 26px; }
+    .faq-item h3 { margin: 0 0 8px; font-size: 17px; }
+    .faq-item p { margin: 0; color: var(--muted); font-size: 14.5px; }
+    .guides-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+    .guide-card { display: block; text-decoration: none; color: var(--text); background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 26px; }
+    .guide-card:hover { border-color: rgba(217, 255, 0, 0.45); }
+    .guide-card h3 { margin: 0 0 8px; font-size: 18px; }
+    .guide-card p { margin: 0 0 14px; color: var(--muted); font-size: 14px; }
+    .guide-card span { color: var(--lime); font-size: 13px; font-weight: 700; }
+    footer { padding: 34px 0 46px; }
+    .footer-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; font-size: 13px; color: var(--subtle); }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 18px; }
+    footer a { color: var(--muted); text-decoration: none; }
+    @media (max-width: 860px) { .hero-grid, .features-grid, .guides-grid { grid-template-columns: 1fr; } .hero { padding: 48px 0; } section { padding: 54px 0; } }
+    @media (max-width: 640px) { .container { padding: 0 18px; } .nav-links { display: none; } .lang { padding-left: 0; border-left: none; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav">
+      <a class="brand" href="../">ROOCODE<span>.</span>DEV</a>
+      <div class="nav-right">
+        <nav class="nav-links" aria-label="ByeBook Navigation">
+          <a href="#features">Funktionen</a>
+          <a href="#privacy">Datenschutz</a>
+          <a href="#faq">FAQ</a>
+          <a href="#guides">Guides</a>
+        </nav>
+        <div class="lang" aria-label="Sprache">
+          <a href="../../byebook/" hreflang="en">EN</a>
+          <a href="../../es/byebook/" hreflang="es">ES</a>
+          <strong>DE</strong>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="badges">
+            <span class="badge lime">iPhone &middot; iOS 16.4+</span>
+            <span class="badge green">100 % auf dem Gerät</span>
+            <span class="badge">Bald verfügbar</span>
+          </div>
+          <h1>Wische dein iPhone-Adressbuch <em>sauber.</em></h1>
+          <p class="lead">
+            Alte Lieferfahrer, Handwerker, einmalige Termine und doppelte Karten verstopfen fast jedes Adressbuch. Mit ByeBook sortierst du jahrelangen Ballast in schnellen Wischgesten — mit Safe Archive, damit du niemanden aus Versehen löschst.
+          </p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#features">Alle Funktionen</a>
+            <a class="btn btn-ghost" href="../../byebook/support.html">Support</a>
+            <a class="btn btn-ghost" href="../../byebook/privacy.html">Datenschutz</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="../../byebook/gif_logo.gif" alt="Animiertes Logo von ByeBook" width="400" height="400" />
+        </div>
+      </div>
+    </section>
+
+    <section id="features">
+      <div class="container">
+        <span class="section-eyebrow">Was in ByeBook steckt</span>
+        <h2>Sechs klare Werkzeuge für echte Adressbücher</h2>
+        <p class="section-sub">Kein Konto, keine Cloud-Analyse. Jede Karte und Statistik läuft direkt lokal auf deinem iPhone.</p>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <span class="chip pink">Swipe Deck</span>
+            <h3>Smart Swipe Deck</h3>
+            <p>Gehe deine Kontakte wie ein Kartenstapel durch, statt endlos durch Apple Kontakte zu scrollen.</p>
+            <ul>
+              <li>Nach links wischen (<strong>BYE</strong>) ins Safe Archive, nach rechts (<strong>STAY</strong>) zum Behalten — <strong>Skip</strong> / <strong>Undo</strong> jederzeit.</li>
+              <li>Lokale Einordnung berechnet <strong>Ghost Score %</strong> und <strong>Stay Score %</strong> über 10 Kategorien: Familie, Freunde, Arbeit, Gesundheit, Behörden/Finanzen, Orte, Einmal-Service, Dating, Ghost und Allgemein.</li>
+              <li>Vorwahl-/Regionserkennung (USA, Kanada, Türkei und international), Prüfung auf fehlenden Nachnamen, E-Mail oder Foto sowie Streak-Zähler (<code>1x</code>, <code>2x</code>).</li>
+              <li>Direkt in Apple Kontakte bearbeiten oder per WhatsApp/Nachrichten kurz prüfen, wer hinter der Nummer steckt.</li>
+            </ul>
+          </article>
+
+          <article class="feature-card">
+            <span class="chip purple">Duplikate</span>
+            <h3>Duplikat-Karte</h3>
+            <p>Schluss mit zwei oder drei gleichen Einträgen aus iCloud, Google und alten Gerätewechseln.</p>
+            <ul>
+              <li>Bündelt Kontakte mit gleicher Nummer oder gleichem Namen auf einer übersichtlichen Karte.</li>
+              <li>Markiert den vollständigsten Eintrag mit dem Label <strong>Best</strong>.</li>
+              <li>Wähle aus, was bleibt, und entferne den Rest mit einem Tipp.</li>
+            </ul>
+          </article>
+
+          <article class="feature-card">
+            <span class="chip green">Sicherheitsnetz</span>
+            <h3>Safe Archive (Ohne Stress)</h3>
+            <p>Viele schieben das Aufräumen vor sich her, weil sie Angst vor Fehllöschungen haben. ByeBook baut eine Pause dazwischen.</p>
+            <ul>
+              <li>Ein Wisch nach links löscht nichts sofort aus Apple Kontakte.</li>
+              <li>Suche im Archiv, filtere nach <strong>All / Ghost / Safe</strong> und sortiere nach <strong>Recent / Score</strong>.</li>
+              <li>Einzeln oder gefiltert gesammelt wiederherstellen; endgültig entfernt wird erst nach Bestätigung von <strong>Delete Forever</strong>.</li>
+            </ul>
+          </article>
+
+          <article class="feature-card">
+            <span class="chip lime">Erinnerungen</span>
+            <h3>Kontakt-Erinnerungen</h3>
+            <p>Nach dem Aufräumen hilft dir ByeBook, mit den wichtigen Menschen wirklich in Kontakt zu bleiben.</p>
+            <ul>
+              <li>Lokale iOS-Mitteilungen für Geburtstage, kurze Anrufe und Job-Follow-ups.</li>
+              <li>Einmalig oder wiederkehrend: <strong>Daily, Weekly, Monthly, Yearly</strong> oder <strong>Custom</strong> (X. Tag im Monat).</li>
+              <li>Praktische Vorschläge für bevorstehende Geburtstage.</li>
+            </ul>
+          </article>
+
+          <article class="feature-card" style="grid-column: 1 / -1;">
+            <span class="chip lime">Statistiken</span>
+            <h3>Adressbuch-Check &amp; Damage Index</h3>
+            <p>Sieh auf einen Blick, wie voll dein Adressbuch wirklich ist und wie die Zahl beim Wischen sinkt.</p>
+            <ul>
+              <li>Halbkreis-Anzeige <strong>Damage Index (%)</strong> mit Aufschlüsselung nach <strong>Ghost</strong>, <strong>Incomplete</strong> und <strong>Real Ones</strong>.</li>
+              <li>Fortschritt, Duplikat-Übersicht, Regionen und Quellen (<strong>iCloud / Google / iPhone</strong>).</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="privacy">
+      <div class="container">
+        <div class="privacy-box">
+          <span class="section-eyebrow" style="color: var(--green);">100 % lokal auf dem Gerät</span>
+          <h2>Deine Kontakte verlassen dein iPhone nicht</h2>
+          <p>Ein Adressbuch enthält private Nummern, Familiennamen, Notizen und Fotos. ByeBook verarbeitet jeden Eintrag lokal auf deinem Gerät — nichts wird hochgeladen, gespeichert, verkauft oder geteilt.</p>
+          <p>Alle Details findest du in unserer <a href="../../byebook/privacy.html" style="color: var(--green);">Datenschutzerklärung</a>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="container">
+        <span class="section-eyebrow">FAQ</span>
+        <h2>Häufige Fragen zu ByeBook</h2>
+        <div class="faq-list">
+          <article class="faq-item">
+            <h3>Wie räumt ByeBook iPhone-Kontakte auf, ohne jemanden versehentlich zu löschen?</h3>
+            <p>Ein Wisch nach links löscht niemanden sofort aus Apple Kontakte. Der Eintrag landet im lokalen Safe Archive von ByeBook, wo du suchen, nach All, Ghost oder Safe filtern, einzeln oder gebündelt wiederherstellen und erst per Delete Forever endgültig löschen kannst.</p>
+          </article>
+          <article class="faq-item">
+            <h3>Lädt ByeBook meine Kontakte auf einen Server hoch?</h3>
+            <p>Nein. Scan, Ghost Score und Stay Score, Kategorisierung und Duplikaterkennung laufen zu 100 % lokal auf deinem iPhone. Deine Nummern, E-Mails, Fotos und Notizen werden niemals hochgeladen, gespeichert, verkauft oder geteilt.</p>
+          </article>
+          <article class="faq-item">
+            <h3>Findet ByeBook doppelte Kontakte zwischen iCloud und Google?</h3>
+            <p>Ja. Mit vollem Kontaktzugriff bündelt ByeBook Einträge mit derselben Telefonnummer oder demselben Namen in einer Duplikat-Karte, markiert den vollständigsten Eintrag mit Best und löscht überflüssige Kopien mit einem Tipp.</p>
+          </article>
+          <article class="faq-item">
+            <h3>Welche iOS-Version braucht ByeBook?</h3>
+            <p>ByeBook benötigt ein iPhone mit iOS 16.4 oder neuer und erscheint zuerst im Apple App Store.</p>
+          </article>
+          <article class="faq-item">
+            <h3>Was sind Damage Index und Ghost Score?</h3>
+            <p>Der Damage Index ist ein Halbkreis-Tacho, der dein Adressbuch nach Ghost, Incomplete und Real Ones aufschlüsselt. Ghost Score % und Stay Score % werden lokal berechnet — anhand von fehlendem Nachnamen, E-Mail oder Foto sowie Kategoriehinweisen.</p>
+          </article>
+          <article class="faq-item">
+            <h3>Gibt es ByeBook für Android?</h3>
+            <p>Aktuell nicht. Die erste Version von ByeBook entsteht gezielt für das iPhone (iOS 16.4+) im App Store.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="guides">
+      <div class="container">
+        <span class="section-eyebrow">Guides</span>
+        <h2>Schritt-für-Schritt-Anleitungen</h2>
+        <div class="guides-grid">
+          <a class="guide-card" href="./iphone-kontakte-aufraeumen.html">
+            <h3>Unordentliche iPhone-Kontakte aufräumen, ohne wichtige Nummern zu löschen</h3>
+            <p>iOS-Bordmittel plus sicherer Workflow für alte Dienstleister und Karteileichen.</p>
+            <span>Guide lesen &rarr;</span>
+          </a>
+          <a class="guide-card" href="./doppelte-kontakte-iphone-loeschen.html">
+            <h3>Doppelte Kontakte auf dem iPhone finden und privat entfernen</h3>
+            <p>Duplikate aus iCloud, Google und Importen ohne Cloud-Upload bereinigen.</p>
+            <span>Guide lesen &rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>&copy; 2026 <a href="../">roocode.dev</a> &middot; ByeBook für iOS</span>
+      <div class="footer-links">
+        <a href="../../byebook/privacy.html">Datenschutz</a>
+        <a href="../../byebook/support.html">Support</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Nutzungsbedingungen</a>
+        <a href="mailto:info@roocode.dev">info@roocode.dev</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
