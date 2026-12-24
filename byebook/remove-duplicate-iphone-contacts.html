@@ -54,18 +54,18 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Why did my iPhone suddenly get duplicate contacts?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Usually it happens after switching phones, turning on both iCloud and Google contact sync at the same time, or importing a SIM or vCard file that already existed in another account." }
+            "name": "My contacts are duplicated now — why?",
+            "acceptedAnswer": { "@type": "Answer", "text": "The main reasons contacts become duplicates are: using a new phone and setting up both iCloud and Google contacts, simultaneously importing contacts from different accounts (SIM card, iCloud), and importing duplicate contacts using vCard files." }
           },
           {
             "@type": "Question",
-            "name": "Does iOS find duplicate contacts that have different names but the same number?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Apple's built-in Duplicates Found tool focuses mainly on matching names. Entries with the same phone number stored under slightly different names often slip through, which is why ByeBook groups matches by both phone number and name." }
+            "name": "Does the native iOS \"Duplicates Found\" tool group different named contacts with the same number?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Apple's native \"Duplicates Found\" tool focuses mainly on name matching, so sometimes different contact names with the same number do not get matched and remain separate. ByeBook addresses this by matching duplicates based on BOTH phone number AND name." }
           },
           {
             "@type": "Question",
-            "name": "Should I grant full or limited contact access when scanning for duplicates?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Duplicate detection needs to compare cards against each other, so on iOS 18+ you should choose Share All Contacts for complete results. With ByeBook, that scan stays 100% on your iPhone." }
+            "name": "Do I have to allow all or only a part of my contacts to access for scanning duplicates?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Duplicate matching on iOS requires cross-card analysis and full access, so it is safer and recommended on iOS 18+ to choose Share All Contacts to ensure complete duplicate scanning and matching. With ByeBook, everything stays on your device." }
           }
         ]
       }
@@ -127,43 +127,42 @@
       <div class="meta">Updated December 25, 2026 &middot; 4 min read &middot; By roocode.dev</div>
 
       <p class="intro">
-        You search for one friend and three identical results pop up — one with their email, one with an old landline, and one with just a mobile number. Duplicate contacts rarely appear all at once; they sneak in slowly every time you switch phones or turn on a new cloud sync.
+        One friend&rsquo;s contact information will appear multiple times. You may see their email in one, a landline in another, and their mobile number in another. Duplicate contact information does not happen all at once. Contact information is duplicated gradually as you migrate your phone to a different model and with every new cloud service you begin using.
       </p>
 
-      <h2>Why duplicate contacts keep coming back</h2>
+      <h2>The reason behind recurring duplicate contacts</h2>
       <ul>
-        <li><strong>Two cloud accounts syncing together:</strong> Running both iCloud and Google Contacts on the same iPhone creates separate copies of the same person.</li>
-        <li><strong>Phone migrations and SIM imports:</strong> Moving from Android to iPhone (or restoring an old backup) often imports cards that already lived in iCloud.</li>
-        <li><strong>Different naming habits:</strong> Saving the same number once as "Maya" and later as "Maya Design" hides the duplicate from a simple name search.</li>
+        <li><strong>Using iCloud and Google Contacts simultaneously:</strong> Doing this results in separate copies of the same individual on your iPhone.</li>
+        <li><strong>Migrating phones or importing a SIM:</strong> Transferring to an iPhone from an Android or re-installing an old backup often brings cards that were previously in iCloud.</li>
+        <li><strong>Using different naming styles:</strong> Storing a name such as &ldquo;Maya&rdquo; one time and &ldquo;Maya Design&rdquo; another time hides the duplicate contact when you search for the name.</li>
       </ul>
 
-      <h2>Step 1: Set one default account before cleaning</h2>
+      <h2>Step 1: Assign one default account before cleaning your contacts</h2>
       <p>
-        Before deleting duplicates, pick one home for new contacts so the problem doesn't restart next week. Open <strong>Settings &rarr; Apps &rarr; Contacts &rarr; Default Account</strong> and choose a single account (most iPhone users pick <strong>iCloud</strong>).
+        Prior to eliminating duplicates, decide where your contacts will reside so that you aren&rsquo;t right back where you started by next week. Open <strong>Settings</strong>, tap <strong>Apps</strong>, then <strong>Contacts</strong>, and finally <strong>Default Account</strong>, and select one of the options (for most users it&rsquo;s <strong>iCloud</strong>).
       </p>
 
-      <h2>Step 2: Try Apple's built-in duplicate banner</h2>
+      <h2>Step 2: Try Apple&rsquo;s own built-in duplicate tool</h2>
       <p>
-        Open the Contacts app and look right beneath your own contact card. If Apple detects exact name duplicates, you'll see a <strong>View Duplicates</strong> option. It works well for quick identical cards, and you can merge items one by one or together.
+        Open the Contacts app. <strong>View Duplicates</strong> will be visible under your contact card if Apple has found some duplicate contacts. This is efficient for merging contacts of the same type.
       </p>
 
-      <h2>Step 3: Catch the duplicates Apple misses — without uploading your list</h2>
+      <h2>Step 3: Finding duplicates Apple&rsquo;s tools miss &mdash; without uploading your contacts</h2>
       <p>
-        Many older "duplicate cleaner" apps ask to export or sync your contacts to an external server. There is no good reason to send every friend's phone number, family member's address, and private note to a third party just to compare strings.
+        Numerous apps used to clean contacts require that you send or sync contacts to an outside server. In order to compare and merge contacts, there&rsquo;s no reason to expose and share all your contacts, including your friends&rsquo; and families&rsquo; numbers and addresses, with anyone else.
       </p>
       <p>
-        In <strong>ByeBook</strong> (coming soon for iOS 16.4+), duplicate matching happens strictly on your iPhone:
+        On <strong>ByeBook</strong> (for iOS 16.4+), the processing happens fully on device for your security:
       </p>
       <ul>
-        <li><strong>Grouped Duplicate Cleaner Cards:</strong> Contacts sharing either the same <strong>phone number</strong> or the same <strong>name</strong> appear together on one clean card.</li>
-        <li><strong>Best recommendation badge:</strong> ByeBook marks the most complete record as <strong>Best</strong> so you don't accidentally keep an empty card and lose someone's email or birthday.</li>
-        <li><strong>One-tap cleanup &amp; source insight:</strong> Pick what to keep, remove the extras in one tap, and inspect your contact sources (<strong>iCloud / Google / iPhone</strong>) inside the stats view.</li>
+        <li><strong>Duplicates grouped in one Card:</strong> Contacts sharing the same phone number or name are grouped into one card, with the most complete card highlighted as <strong>Best</strong>.</li>
+        <li><strong>Cleanup in a tap:</strong> Choose what to keep, clear the extras in one tap, and view details of all contact sources (<strong>iCloud</strong>, <strong>Google</strong>, <strong>iPhone</strong>) directly in Stats View.</li>
       </ul>
 
       <div class="callout">
-        <h3>Clean duplicates privately with ByeBook</h3>
+        <h3>Clean Duplicates Locally on Your Phone</h3>
         <p style="margin: 0; color: #CBD5E1; font-size: 14.5px;">
-          Built for iPhone (iOS 16.4+). Group duplicates by phone number or name, keep the Best card, and process 100% of your contacts locally on your device.
+          iOS 16.4+ Support. Built for iOS. Combine duplicate contacts using phone numbers or names and keep the &ldquo;Best&rdquo; card, while keeping all contact information on your phone.
         </p>
         <a href="./">Explore ByeBook &rarr;</a>
       </div>
@@ -171,16 +170,21 @@
       <section class="faq">
         <h2>Quick FAQ</h2>
         <div class="faq-item">
-          <h3>Why did my iPhone suddenly get duplicate contacts?</h3>
-          <p>Usually it happens after switching phones, turning on both iCloud and Google contact sync at the same time, or importing a SIM or vCard file that already existed in another account.</p>
+          <h3>My contacts are duplicated now &mdash; why?</h3>
+          <p>The main reasons contacts become duplicates are:</p>
+          <ul style="margin: 8px 0 0; font-size: 14.5px;">
+            <li>Using a new phone and setting up both iCloud and Google contacts.</li>
+            <li>Simultaneously importing contacts from different accounts (SIM card, iCloud).</li>
+            <li>Importing duplicate contacts using vCard files.</li>
+          </ul>
         </div>
         <div class="faq-item">
-          <h3>Does iOS find duplicate contacts that have different names but the same number?</h3>
-          <p>Apple's built-in Duplicates Found tool focuses mainly on matching names. Entries with the same phone number stored under slightly different names often slip through, which is why ByeBook groups matches by both phone number and name.</p>
+          <h3>Does the native iOS &ldquo;Duplicates Found&rdquo; tool group different named contacts with the same number?</h3>
+          <p>Apple&rsquo;s native &ldquo;Duplicates Found&rdquo; tool focuses mainly on name matching, so sometimes different contact names with the same number do not get matched and remain separate. ByeBook addresses this by matching duplicates based on BOTH phone number AND name.</p>
         </div>
         <div class="faq-item">
-          <h3>Should I grant full or limited contact access when scanning for duplicates?</h3>
-          <p>Duplicate detection needs to compare cards against each other, so on iOS 18+ you should choose Share All Contacts for complete results. With ByeBook, that scan stays 100% on your iPhone.</p>
+          <h3>Do I have to allow all or only a part of my contacts to access for scanning duplicates?</h3>
+          <p>Duplicate matching on iOS requires cross-card analysis and full access, so it is safer and recommended on iOS 18+ to choose <strong>Share All Contacts</strong> to ensure complete duplicate scanning and matching. With ByeBook, everything stays on your device.</p>
         </div>
       </section>
     </article>
