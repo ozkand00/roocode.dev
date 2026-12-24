@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>roocode.dev — Apps Cotidianas Hechas Simples | ByeBook y Más</title>
+  <meta name="description" content="roocode.dev es un estudio de apps móviles ligeras para el día a día. Conoce ByeBook para iOS: limpia contactos desordenados y duplicados en tu iPhone en privado." />
+  <meta name="referrer" content="origin" />
+  <link rel="canonical" href="https://roocode.dev/es/" />
+  <link rel="alternate" hreflang="en" href="https://roocode.dev/" />
+  <link rel="alternate" hreflang="es" href="https://roocode.dev/es/" />
+  <link rel="alternate" hreflang="de" href="https://roocode.dev/de/" />
+  <link rel="alternate" hreflang="x-default" href="https://roocode.dev/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="roocode.dev" />
+  <meta property="og:title" content="roocode.dev — Apps Cotidianas Hechas Simples | ByeBook y Más" />
+  <meta property="og:description" content="Estudio de apps móviles rápidas y prácticas. Primera app: ByeBook para iOS, limpieza privada de contactos de iPhone deslizando." />
+  <meta property="og:url" content="https://roocode.dev/es/" />
+  <meta property="og:image" content="https://roocode.dev/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="roocode.dev — Apps Cotidianas Hechas Simples | ByeBook y Más" />
+  <meta name="twitter:description" content="Apps móviles rápidas y ligeras para la vida real. Primera app: ByeBook para iOS." />
+  <meta name="twitter:image" content="https://roocode.dev/og-image.png" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://roocode.dev/#organization",
+        "name": "roocode.dev",
+        "url": "https://roocode.dev/",
+        "logo": "https://roocode.dev/og-image.png",
+        "email": "info@roocode.dev",
+        "description": "Estudio independiente de apps móviles cotidianas, rápidas y ligeras. Creador de ByeBook para iOS."
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://roocode.dev/es/#website",
+        "url": "https://roocode.dev/es/",
+        "name": "roocode.dev",
+        "inLanguage": "es",
+        "publisher": { "@id": "https://roocode.dev/#organization" }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "ByeBook",
+        "operatingSystem": "iOS 16.4+",
+        "applicationCategory": "UtilitiesApplication",
+        "url": "https://roocode.dev/es/byebook/",
+        "description": "Limpiador y organizador de contactos para iPhone 100% en el dispositivo: desliza para archivar sin riesgo, elimina duplicados, mide tu Damage Index y crea recordatorios locales.",
+        "publisher": { "@id": "https://roocode.dev/#organization" }
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #07080b;
+      --surface: #0e1017;
+      --surface-2: #131620;
+      --border: rgba(255, 255, 255, 0.1);
+      --border-strong: rgba(255, 255, 255, 0.28);
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --subtle: #64748b;
+      --accent: #36d876;
+      --lime: #d9ff00;
+      --danger: #f87171;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+    .container { width: 100%; max-width: 1120px; margin: 0 auto; padding: 0 28px; }
+    .topbar { position: sticky; top: 0; z-index: 40; background: rgba(7, 8, 11, 0.86); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid var(--border); }
+    .nav { height: 68px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .wordmark { text-decoration: none; color: var(--text); font-weight: 900; font-size: 19px; letter-spacing: 0.06em; text-transform: uppercase; white-space: nowrap; }
+    .wordmark span { color: var(--accent); }
+    .nav-right { display: flex; align-items: center; gap: 28px; }
+    .nav-links { display: flex; align-items: center; gap: 24px; }
+    .nav-links a { color: var(--muted); text-decoration: none; font-size: 11px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; transition: color 0.15s ease; }
+    .nav-links a:hover { color: var(--text); }
+    .lang-switch { display: inline-flex; align-items: center; gap: 6px; padding-left: 16px; border-left: 1px solid var(--border); font-family: var(--mono); font-size: 11px; letter-spacing: 0.08em; }
+    .lang-switch a, .lang-switch strong { text-decoration: none; padding: 2px 5px; border-radius: 2px; }
+    .lang-switch a { color: var(--subtle); }
+    .lang-switch a:hover { color: var(--text); }
+    .lang-switch strong { color: var(--accent); font-weight: 700; }
+    .eyebrow { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: 0.24em; text-transform: uppercase; color: var(--muted); margin-bottom: 16px; }
+    .display-title { margin: 0; font-weight: 800; text-transform: uppercase; letter-spacing: -0.03em; line-height: 0.96; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 13px 24px; border-radius: 2px; font-family: inherit; font-size: 11px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; text-decoration: none; cursor: pointer; transition: background 0.18s ease, color 0.18s ease, border-color 0.18s ease, opacity 0.15s ease; }
+    .btn-solid { background: #ffffff; color: #07080b; border: 1px solid #ffffff; }
+    .btn-solid:hover:not(:disabled) { background: #e2e8f0; border-color: #e2e8f0; }
+    .btn-outline { background: transparent; color: #ffffff; border: 1px solid rgba(255, 255, 255, 0.36); }
+    .btn-outline:hover:not(:disabled) { border-color: #ffffff; background: rgba(255, 255, 255, 0.08); }
+    .btn:disabled { opacity: 0.55; cursor: not-allowed; }
+    .hero { position: relative; min-height: 82vh; display: flex; align-items: center; justify-content: center; overflow: hidden; border-bottom: 1px solid var(--border); background: var(--bg); }
+    .hero-bg-base, .hero-bg-color { position: absolute; inset: 0; background-image: url("../bg-dev.svg"); background-size: cover; background-position: center; pointer-events: none; }
+    .hero-bg-base { filter: grayscale(100%) brightness(0.92) contrast(1.22); }
+    .hero-bg-color { opacity: 0; transition: opacity 0.35s ease; filter: brightness(1.28) saturate(1.4) contrast(1.1); -webkit-mask-image: radial-gradient(300px circle at var(--mx, 50%) var(--my, 50%), #000 0%, rgba(0,0,0,0.48) 50%, transparent 76%); mask-image: radial-gradient(300px circle at var(--mx, 50%) var(--my, 50%), #000 0%, rgba(0,0,0,0.48) 50%, transparent 76%); }
+    .hero.is-hovering .hero-bg-color { opacity: 1; }
+    .hero-vignette { position: absolute; inset: 0; background: radial-gradient(ellipse at center, rgba(7, 8, 11, 0.14) 0%, rgba(7, 8, 11, 0.65) 100%); pointer-events: none; }
+    .hero-content { position: relative; z-index: 2; text-align: center; padding: 88px 24px; max-width: 860px; }
+    .hero-content h1 { font-size: clamp(38px, 6.8vw, 72px); margin-bottom: 22px; }
+    .hero-sub { margin: 0 auto 36px; max-width: 560px; font-size: 16px; color: #cbd5e1; }
+    .hero-cta { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 14px; }
+    .quote-band { border-bottom: 1px solid var(--border); background: var(--surface); padding: 72px 0; text-align: center; }
+    .quote-band blockquote { margin: 0 auto; max-width: 720px; font-size: clamp(20px, 3vw, 28px); font-weight: 500; letter-spacing: -0.015em; line-height: 1.4; color: #e2e8f0; }
+    .apps-band, .studio-band { padding: 96px 0; border-bottom: 1px solid var(--border); }
+    .studio-band { background: var(--surface); }
+    .section-head { margin-bottom: 44px; }
+    .section-head h2 { font-size: clamp(32px, 5vw, 52px); }
+    .section-head p { margin: 14px 0 0; max-width: 620px; color: var(--muted); font-size: 15px; }
+    .app-showcase { display: grid; grid-template-columns: minmax(280px, 0.92fr) 1.08fr; border: 1px solid var(--border); background: var(--surface); }
+    .app-media { display: flex; align-items: center; justify-content: center; padding: 20px; background: #0a0c12; border-right: 1px solid var(--border); overflow: hidden; }
+    .app-media img { display: block; width: 100%; height: auto; max-height: 460px; object-fit: contain; }
+    .app-info { display: flex; flex-direction: column; justify-content: center; padding: 46px; }
+    .tag-row { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 20px; }
+    .meta-tag { padding: 4px 10px; border: 1px solid var(--border); font-size: 10px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); }
+    .meta-tag.accent { border-color: rgba(217, 255, 0, 0.35); color: var(--lime); }
+    .app-info h3 { margin: 0 0 18px; font-size: clamp(30px, 4vw, 44px); font-weight: 800; letter-spacing: -0.025em; text-transform: uppercase; line-height: 1; }
+    .app-info p { margin: 0 0 16px; color: var(--muted); font-size: 15px; max-width: 480px; }
+    .app-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+    .upcoming-strip { margin-top: 24px; padding: 22px 28px; border: 1px solid var(--border); background: rgba(14, 16, 23, 0.6); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+    .upcoming-strip .eyebrow { margin-bottom: 0; color: var(--accent); }
+    .upcoming-strip p { margin: 0; color: var(--muted); font-size: 14px; }
+    .pillars-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-bottom: 56px; }
+    .pillar-card { border: 1px solid var(--border); background: var(--bg); padding: 28px; }
+    .pillar-num { display: block; font-family: var(--mono); font-size: 11px; color: var(--accent); letter-spacing: 0.14em; margin-bottom: 14px; }
+    .pillar-card h3 { margin: 0 0 10px; font-size: 18px; font-weight: 700; }
+    .pillar-card p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.65; }
+    .guides-subhead { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 20px; padding-top: 40px; border-top: 1px solid var(--border); }
+    .guides-subhead h3 { margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; }
+    .guides-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+    .guide-card { display: flex; flex-direction: column; justify-content: space-between; text-decoration: none; color: var(--text); border: 1px solid var(--border); background: var(--bg); padding: 28px; transition: border-color 0.18s ease, background 0.18s ease; }
+    .guide-card:hover { border-color: rgba(255, 255, 255, 0.34); background: #0c0f16; }
+    .guide-meta { font-family: var(--mono); font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--lime); margin-bottom: 12px; }
+    .guide-card h4 { margin: 0 0 10px; font-size: 20px; font-weight: 700; line-height: 1.3; }
+    .guide-card p { margin: 0 0 20px; font-size: 14px; color: var(--muted); }
+    .guide-link { font-size: 11px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--accent); }
+    .contact-band { position: relative; padding: 96px 0; overflow: hidden; background: var(--bg); }
+    .contact-bg { position: absolute; inset: 0; background-image: url("../bg-dev.svg"); background-size: cover; background-position: bottom center; filter: grayscale(100%) brightness(0.45); opacity: 0.85; pointer-events: none; }
+    .contact-vignette { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(7, 8, 11, 0.88) 0%, rgba(7, 8, 11, 0.65) 50%, rgba(7, 8, 11, 0.94) 100%); pointer-events: none; }
+    .contact-grid { position: relative; z-index: 2; display: grid; grid-template-columns: 0.85fr 1.15fr; gap: 48px; align-items: start; }
+    .contact-side h2 { font-size: clamp(32px, 5vw, 52px); margin-bottom: 18px; }
+    .contact-side p { margin: 0 0 28px; color: var(--muted); font-size: 15px; max-width: 340px; }
+    .contact-detail { border-top: 1px solid var(--border); padding-top: 20px; }
+    .contact-detail span { display: block; font-size: 10px; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: var(--subtle); margin-bottom: 6px; }
+    .contact-detail a { color: var(--text); text-decoration: none; font-family: var(--mono); font-size: 15px; }
+    .contact-detail a:hover { color: var(--accent); }
+    .form-panel { background: rgba(14, 16, 23, 0.82); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border: 1px solid var(--border); padding: 36px; }
+    form { display: grid; gap: 18px; }
+    .field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .field { display: flex; flex-direction: column; gap: 6px; }
+    label { font-size: 10px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: #cbd5e1; }
+    input[type="text"], input[type="email"], textarea { width: 100%; padding: 12px 14px; border-radius: 2px; border: 1px solid var(--border); background: rgba(7, 8, 11, 0.8); color: var(--text); font-family: inherit; font-size: 14px; outline: none; }
+    input:focus, textarea:focus { border-color: rgba(255, 255, 255, 0.55); }
+    textarea { min-height: 118px; resize: vertical; }
+    .hp-field { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; opacity: 0; pointer-events: none; }
+    .captcha-box { display: flex; flex-direction: column; gap: 10px; padding: 14px; border: 1px solid var(--border); background: rgba(7, 8, 11, 0.65); }
+    .captcha-row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+    #captcha-canvas { display: block; width: 260px; height: 84px; max-width: 100%; border: 1px solid rgba(255, 255, 255, 0.14); background: #090b10; user-select: none; }
+    .captcha-controls { display: flex; align-items: center; gap: 10px; flex: 1; min-width: 170px; }
+    #captcha-input { width: 104px; font-family: var(--mono); font-size: 16px; text-align: center; }
+    .captcha-refresh { padding: 12px 16px; }
+    .captcha-hint { font-size: 12px; color: var(--subtle); }
+    .form-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; }
+    .status { font-size: 13px; min-height: 20px; }
+    .status.success { color: var(--accent); }
+    .status.error { color: var(--danger); }
+    .status a { color: var(--lime); }
+    footer { border-top: 1px solid var(--border); background: var(--bg); padding: 36px 0; }
+    .footer-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }
+    .footer-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 20px; font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--subtle); }
+    footer a { color: var(--muted); text-decoration: none; }
+    footer a:hover { color: var(--text); }
+    @media (max-width: 900px) { .app-showcase, .pillars-grid, .guides-grid, .contact-grid { grid-template-columns: 1fr; } .app-media { border-right: none; border-bottom: 1px solid var(--border); } .app-info { padding: 32px 24px; } .form-panel { padding: 24px; } }
+    @media (max-width: 680px) { .container { padding: 0 18px; } .nav-links { display: none; } .lang-switch { padding-left: 0; border-left: none; } .field-row { grid-template-columns: 1fr; } .apps-band, .studio-band, .contact-band { padding: 68px 0; } .quote-band { padding: 52px 0; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav">
+      <a class="wordmark" href="#home">ROOCODE<span>.</span>DEV</a>
+      <div class="nav-right">
+        <nav class="nav-links" aria-label="Principal">
+          <a href="#home">Inicio</a>
+          <a href="#apps">Apps</a>
+          <a href="#guides">Guías</a>
+          <a href="#contact">Contacto</a>
+        </nav>
+        <div class="lang-switch" aria-label="Idioma">
+          <a href="../" hreflang="en">EN</a>
+          <strong>ES</strong>
+          <a href="../de/" hreflang="de">DE</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-bg-base" aria-hidden="true"></div>
+      <div class="hero-bg-color" aria-hidden="true"></div>
+      <div class="hero-vignette" aria-hidden="true"></div>
+      <div class="hero-content">
+        <span class="eyebrow">ROOCODE.DEV &middot; Estudio de Apps Diarias</span>
+        <h1 class="display-title">Apps cotidianas hechas<br />para la vida real</h1>
+        <p class="hero-sub">
+          Diseñamos y lanzamos apps móviles ligeras que resuelven pequeños problemas del día a día sin complicarte la vida.
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-solid" href="#apps">Ver Apps</a>
+          <a class="btn btn-outline" href="#contact">Escribirnos</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="quote-band" aria-label="Filosofía">
+      <div class="container">
+        <blockquote>&ldquo;Herramientas sencillas, bien pensadas<br />hechas para sentirse ligeras.&rdquo;</blockquote>
+      </div>
+    </section>
+
+    <section id="apps" class="apps-band">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">01 / App Destacada</span>
+          <h2 class="display-title">Apps</h2>
+          <p>
+            Cada app de roocode.dev nace de una molestia real en nuestros propios teléfonos — empezando por una forma rápida y segura de ordenar la agenda del iPhone.
+          </p>
+        </div>
+
+        <article class="app-showcase">
+          <div class="app-media">
+            <img src="../byebook/gif_logo.gif" alt="Logo animado de ByeBook para iOS" width="460" height="460" />
+          </div>
+
+          <div class="app-info">
+            <div class="tag-row">
+              <span class="meta-tag">iOS 16.4+</span>
+              <span class="meta-tag accent">Próximamente</span>
+            </div>
+            <h3>ByeBook</h3>
+            <p>
+              Años de repartidores, fontaneros, servicios de una sola vez y números duplicados convierten tus contactos del iPhone en un caos. Con ByeBook los revisas deslizando, agrupas duplicados en una sola tarjeta y creas recordatorios locales para quien sí importa.
+            </p>
+            <p>
+              Deslizar a la izquierda envía el contacto a un Archivo Seguro dentro de la app en lugar de borrarlo de golpe. Todo se analiza localmente en tu dispositivo, sin subir tu agenda a ningún servidor.
+            </p>
+            <div class="app-actions">
+              <a class="btn btn-solid" href="./byebook/">Explorar ByeBook</a>
+              <a class="btn btn-outline" href="../byebook/privacy.html">Privacidad</a>
+              <a class="btn btn-outline" href="../byebook/support.html">Soporte</a>
+              <a class="btn btn-outline" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Términos (EULA)</a>
+            </div>
+          </div>
+        </article>
+
+        <div class="upcoming-strip">
+          <span class="eyebrow">Siguiente</span>
+          <p>Más apps en desarrollo.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="guides" class="studio-band">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">02 / Estudio y Guías</span>
+          <h2 class="display-title">Cómo creamos</h2>
+          <p>
+            roocode.dev es un estudio centrado en apps prácticas y directas: abres la app treinta segundos, resuelves el pendiente y sigues con tu día.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <span class="pillar-num">01 / ENFOQUE</span>
+            <h3>Una tarea clara por app</h3>
+            <p>
+              En lugar de meter diez funciones sin relación detrás de menús confusos, cada aplicación resuelve un problema cotidiano concreto de principio a fin.
+            </p>
+          </article>
+          <article class="pillar-card">
+            <span class="pillar-num">02 / RAPIDEZ</span>
+            <h3>Ligera, ágil y nativa</h3>
+            <p>
+              Una app útil debe abrir al instante y cuidar la batería. Priorizamos gestos directos, textos claros y pantallas que se entienden desde el primer toque.
+            </p>
+          </article>
+          <article class="pillar-card">
+            <span class="pillar-num">03 / PRIVACIDAD</span>
+            <h3>Tus datos son tuyos</h3>
+            <p>
+              Cuando algo puede funcionar dentro del teléfono, debe quedarse ahí. En ByeBook tu agenda se procesa en tu iPhone y nunca sale de tu dispositivo.
+            </p>
+          </article>
+        </div>
+
+        <div class="guides-subhead">
+          <h3>Guías prácticas de contactos en iPhone</h3>
+        </div>
+        <div class="guides-grid">
+          <a class="guide-card" href="./byebook/limpiar-contactos-iphone.html">
+            <div>
+              <div class="guide-meta">Guía &middot; Contactos iPhone</div>
+              <h4>Cómo limpiar contactos desordenados en iPhone sin borrar a nadie importante</h4>
+              <p>Pasos reales para quitar números viejos, fichas sin apellido y contactos dormidos usando opciones nativas de iOS y el Archivo Seguro de ByeBook.</p>
+            </div>
+            <span class="guide-link">Leer guía &rarr;</span>
+          </a>
+
+          <a class="guide-card" href="./byebook/eliminar-contactos-duplicados-iphone.html">
+            <div>
+              <div class="guide-meta">Guía &middot; Duplicados y Privacidad</div>
+              <h4>Cómo encontrar y eliminar contactos duplicados en iPhone en privado</h4>
+              <p>Por qué se multiplican los contactos entre iCloud, Google y la tarjeta SIM, qué deja pasar Apple y cómo unificarlos sin subir tu agenda.</p>
+            </div>
+            <span class="guide-link">Leer guía &rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-band">
+      <div class="contact-bg" aria-hidden="true"></div>
+      <div class="contact-vignette" aria-hidden="true"></div>
+      <div class="container contact-grid">
+        <div class="contact-side">
+          <span class="eyebrow">Consultas</span>
+          <h2 class="display-title">Contacto</h2>
+          <p>
+            ¿Dudas sobre ByeBook, ideas para próximas apps o propuestas de colaboración? Escríbenos y te respondemos pronto.
+          </p>
+          <div class="contact-detail">
+            <span>Correo directo</span>
+            <a href="mailto:info@roocode.dev">info@roocode.dev</a>
+          </div>
+        </div>
+
+        <div class="form-panel">
+          <form id="contact-form" novalidate>
+            <div class="field-row">
+              <div class="field">
+                <label for="name">Nombre</label>
+                <input id="name" name="name" type="text" maxlength="100" autocomplete="name" placeholder="Tu nombre" required />
+              </div>
+              <div class="field">
+                <label for="email">Correo</label>
+                <input id="email" name="email" type="email" maxlength="160" autocomplete="email" placeholder="tu@ejemplo.com" required />
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="message">Mensaje</label>
+              <textarea id="message" name="message" maxlength="2000" placeholder="¿En qué podemos ayudarte?" required></textarea>
+            </div>
+
+            <div class="hp-field" aria-hidden="true">
+              <label for="_honey">Deja este campo vacío</label>
+              <input id="_honey" name="_honey" type="text" tabindex="-1" autocomplete="off" />
+            </div>
+
+            <div class="captcha-box">
+              <label for="captcha-input">Verificación</label>
+              <div class="captcha-row">
+                <canvas id="captcha-canvas" width="260" height="84" role="img" aria-label="Reto matemático visual"></canvas>
+                <div class="captcha-controls">
+                  <input id="captcha-input" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="4" placeholder="Resultado" autocomplete="off" required />
+                  <button id="captcha-refresh" class="btn btn-outline captcha-refresh" type="button" aria-label="Generar otro reto">Nuevo</button>
+                </div>
+              </div>
+              <span class="captcha-hint">Resuelve la operación de arriba y escribe el número.</span>
+            </div>
+
+            <div class="form-actions">
+              <button id="submit-btn" class="btn btn-solid" type="submit">Enviar Mensaje</button>
+              <div id="form-status" class="status" role="status" aria-live="polite"></div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <a class="wordmark" href="#home">ROOCODE<span>.</span>DEV</a>
+      <div class="footer-meta">
+        <span>&copy; 2026 roocode.dev</span>
+        <a href="mailto:info@roocode.dev">info@roocode.dev</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const hero = document.querySelector(".hero");
+      if (hero) {
+        hero.addEventListener("pointermove", function (e) {
+          if (e.pointerType !== "mouse") return;
+          const rect = hero.getBoundingClientRect();
+          hero.style.setProperty("--mx", (((e.clientX - rect.left) / rect.width) * 100).toFixed(2) + "%");
+          hero.style.setProperty("--my", (((e.clientY - rect.top) / rect.height) * 100).toFixed(2) + "%");
+          hero.classList.add("is-hovering");
+        });
+        hero.addEventListener("pointerleave", function () { hero.classList.remove("is-hovering"); });
+      }
+
+      const pageLoadedAt = Date.now();
+      const form = document.getElementById("contact-form");
+      const nameInput = document.getElementById("name");
+      const emailInput = document.getElementById("email");
+      const messageInput = document.getElementById("message");
+      const honeyInput = document.getElementById("_honey");
+      const canvas = document.getElementById("captcha-canvas");
+      const captchaInput = document.getElementById("captcha-input");
+      const refreshBtn = document.getElementById("captcha-refresh");
+      const submitBtn = document.getElementById("submit-btn");
+      const statusEl = document.getElementById("form-status");
+      let expectedAnswer = 0;
+
+      function randInt(min, max) { return Math.floor(Math.random() * (max - min + 1)) + min; }
+      function randFloat(min, max) { return Math.random() * (max - min) + min; }
+      function pick(arr) { return arr[Math.floor(Math.random() * arr.length)]; }
+
+      function drawCaptcha() {
+        const ctx = canvas.getContext("2d");
+        const logicalW = 260, logicalH = 84;
+        const dpr = Math.max(1, Math.min(window.devicePixelRatio || 1, 3));
+        canvas.width = logicalW * dpr;
+        canvas.height = logicalH * dpr;
+        canvas.style.width = logicalW + "px";
+        canvas.style.height = logicalH + "px";
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+        const bg = ctx.createLinearGradient(0, 0, logicalW, logicalH);
+        bg.addColorStop(0, "#090c12"); bg.addColorStop(0.5, "#111622"); bg.addColorStop(1, "#0a0f14");
+        ctx.fillStyle = bg; ctx.fillRect(0, 0, logicalW, logicalH);
+
+        ctx.save(); ctx.strokeStyle = "rgba(148, 163, 184, 0.11)"; ctx.lineWidth = 1;
+        for (let i = 0; i < 6; i++) { ctx.beginPath(); const gx = randFloat(-10, logicalW + 10); ctx.moveTo(gx, 0); ctx.lineTo(gx + randFloat(-28, 28), logicalH); ctx.stroke(); }
+        for (let i = 0; i < 3; i++) { ctx.beginPath(); ctx.arc(randFloat(20, logicalW - 20), randFloat(12, logicalH - 12), randFloat(18, 42), 0, Math.PI * 2); ctx.stroke(); }
+        ctx.restore();
+
+        const isAdd = Math.random() < 0.5;
+        let a, b, op;
+        if (isAdd) { a = randInt(10, 49); b = randInt(10, 49); op = "+"; expectedAnswer = a + b; }
+        else { a = randInt(25, 69); b = randInt(10, a - 10); op = "\u2212"; expectedAnswer = a - b; }
+
+        const aStr = String(a), bStr = String(b);
+        const tokens = [
+          { ch: aStr[0], stepAfter: 18, yDir: -1 },
+          { ch: aStr[1], stepAfter: 34, yDir: 1 },
+          { ch: op, stepAfter: 34, yDir: 0 },
+          { ch: bStr[0], stepAfter: 18, yDir: -1 },
+          { ch: bStr[1], stepAfter: 34, yDir: 1 },
+          { ch: "=", stepAfter: 30, yDir: 0 },
+          { ch: "?", stepAfter: 0, yDir: 0 }
+        ];
+        const totalAdvance = tokens.reduce(function (s, t) { return s + t.stepAfter; }, 0);
+        let x = (logicalW - totalAdvance) / 2 + randFloat(-8, 8);
+        const palette = ["#f8fafc", "#d9ff00", "#36d876", "#93c5fd", "#e2e8f0"];
+        const weights = ["600", "700", "800"], styles = ["normal", "italic"];
+
+        const positions = tokens.map(function (token) {
+          const yOffset = token.yDir === -1 ? -randFloat(11, 17) : (token.yDir === 1 ? randFloat(11, 17) : randFloat(-6, 6));
+          const pos = { ch: token.ch, x: x + randFloat(-2.5, 2.5), y: logicalH / 2 + yOffset, angle: randFloat(-0.35, 0.35), size: randInt(22, 28), color: pick(palette), weight: pick(weights), style: pick(styles) };
+          x += token.stepAfter + randFloat(-2, 3);
+          return pos;
+        });
+
+        const noiseColors = ["rgba(54, 216, 118, 0.28)", "rgba(217, 255, 0, 0.22)", "rgba(147, 197, 253, 0.25)", "rgba(226, 232, 240, 0.2)"];
+        const lineCount = randInt(4, 6);
+        for (let i = 0; i < Math.ceil(lineCount / 2); i++) {
+          ctx.beginPath(); ctx.strokeStyle = pick(noiseColors); ctx.lineWidth = randFloat(1, 1.6);
+          ctx.moveTo(randFloat(0, 30), randFloat(8, logicalH - 8));
+          ctx.bezierCurveTo(randFloat(60, 120), randFloat(0, logicalH), randFloat(140, 200), randFloat(0, logicalH), randFloat(logicalW - 30, logicalW), randFloat(8, logicalH - 8));
+          ctx.stroke();
+        }
+        positions.forEach(function (g) {
+          ctx.save(); ctx.translate(g.x, g.y); ctx.rotate(g.angle);
+          ctx.font = g.style + " " + g.weight + " " + g.size + "px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace";
+          ctx.textAlign = "center"; ctx.textBaseline = "middle";
+          ctx.fillStyle = "rgba(0, 0, 0, 0.45)"; ctx.fillText(g.ch, 1.5, 2);
+          ctx.fillStyle = g.color; ctx.fillText(g.ch, 0, 0); ctx.restore();
+        });
+        for (let i = 0; i < Math.floor(lineCount / 2); i++) {
+          ctx.beginPath(); ctx.strokeStyle = pick(noiseColors); ctx.lineWidth = randFloat(0.9, 1.4);
+          ctx.moveTo(randFloat(0, 36), randFloat(6, logicalH - 6));
+          ctx.quadraticCurveTo(randFloat(logicalW * 0.35, logicalW * 0.65), randFloat(4, logicalH - 4), randFloat(logicalW - 36, logicalW), randFloat(6, logicalH - 6));
+          ctx.stroke();
+        }
+        for (let i = 0; i < randInt(50, 70); i++) {
+          ctx.beginPath(); ctx.fillStyle = pick(["rgba(248, 250, 252, 0.24)", "rgba(54, 216, 118, 0.25)", "rgba(148, 163, 184, 0.26)", "rgba(217, 255, 0, 0.2)"]);
+          ctx.arc(randFloat(4, logicalW - 4), randFloat(4, logicalH - 4), randFloat(0.7, 1.7), 0, Math.PI * 2); ctx.fill();
+        }
+      }
+
+      function setStatus(text, type, fallbackMailto) {
+        statusEl.textContent = "";
+        statusEl.className = "status" + (type ? " " + type : "");
+        statusEl.appendChild(document.createTextNode(text));
+        if (fallbackMailto) {
+          statusEl.appendChild(document.createTextNode(" "));
+          const link = document.createElement("a"); link.href = fallbackMailto; link.textContent = "Escríbenos directamente";
+          statusEl.appendChild(link);
+        }
+      }
+
+      refreshBtn.addEventListener("click", function () { drawCaptcha(); captchaInput.value = ""; captchaInput.focus(); });
+
+      form.addEventListener("submit", async function (event) {
+        event.preventDefault();
+        if (honeyInput.value.trim() !== "") return;
+        if (Date.now() - pageLoadedAt < 2000) { setStatus("Espera un momento e inténtalo de nuevo.", "error"); return; }
+
+        const name = nameInput.value.trim(), email = emailInput.value.trim(), message = messageInput.value.trim(), rawAnswer = captchaInput.value.trim();
+        if (!name || !email || !message) { setStatus("Completa tu nombre, correo y mensaje.", "error"); return; }
+        if (!emailInput.checkValidity()) { setStatus("Introduce un correo válido.", "error"); emailInput.focus(); return; }
+        if (!/^\d+$/.test(rawAnswer) || parseInt(rawAnswer, 10) !== expectedAnswer) {
+          setStatus("Resultado incorrecto. Prueba con el nuevo reto.", "error"); drawCaptcha(); captchaInput.value = ""; captchaInput.focus(); return;
+        }
+
+        submitBtn.disabled = true; submitBtn.textContent = "Enviando..."; setStatus("Enviando tu mensaje...", "");
+        const mailtoFallback = "mailto:info@roocode.dev?subject=" + encodeURIComponent("Mensaje de " + name + " (roocode.dev)") + "&body=" + encodeURIComponent(message + "\n\nDe: " + name + " <" + email + ">");
+        const controller = new AbortController();
+        const timeoutId = setTimeout(function () { controller.abort(); }, 15000);
+
+        try {
+          const response = await fetch("https://api.web3forms.com/submit", {
+            method: "POST", signal: controller.signal,
+            headers: { "Content-Type": "application/json", "Accept": "application/json" },
+            body: JSON.stringify({ access_key: "e4c90d72-9063-41b0-bbec-02534f1ad2ad", subject: "New message from roocode.dev (ES)", from_name: "roocode.dev", name: name, email: email, message: message, botcheck: "" })
+          });
+          const data = await response.json().catch(function () { return {}; });
+          if (!response.ok || !data.success) throw new Error(data.message || "Request failed");
+          form.reset(); drawCaptcha(); setStatus("¡Gracias! Tu mensaje fue enviado.", "success");
+        } catch (err) {
+          drawCaptcha(); captchaInput.value = ""; setStatus("No se pudo enviar ahora mismo.", "error", mailtoFallback);
+        } finally {
+          clearTimeout(timeoutId); submitBtn.disabled = false; submitBtn.textContent = "Enviar Mensaje";
+        }
+      });
+
+      drawCaptcha();
+    })();
+  </script>
+</body>
+</html>
