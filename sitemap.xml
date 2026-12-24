@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <!-- Studio Home -->
+  <url>
+    <loc>https://roocode.dev/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://roocode.dev/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://roocode.dev/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://roocode.dev/de/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://roocode.dev/" />
+  </url>
+  <url>
+    <loc>https://roocode.dev/es/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://roocode.dev/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://roocode.dev/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://roocode.dev/de/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://roocode.dev/" />
+  </url>
+  <url>
+    <loc>https://roocode.dev/de/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://roocode.dev/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://roocode.dev/es/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://roocode.dev/de/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://roocode.dev/" />
+  </url>
+
+  <!-- ByeBook Product Pages -->
+  <url>
+    <loc>https://roocode.dev/byebook/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://roocode.dev/byebook/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://roocode.dev/es/byebook/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://roocode.dev/de/byebook/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://roocode.dev/byebook/" />
+  </url>
+  <url>
+    <loc>https://roocode.dev/es/byebook/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://roocode.dev/byebook/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://roocode.dev/es/byebook/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://roocode.dev/de/byebook/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://roocode.dev/byebook/" />
+  </url>
+  <url>
+    <loc>https://roocode.dev/de/byebook/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://roocode.dev/byebook/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://roocode.dev/es/byebook/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://roocode.dev/de/byebook/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://roocode.dev/byebook/" />
+  </url>
+
+  <!-- Guide 1: Clean messy iPhone contacts -->
+  <url>
+    <loc>https://roocode.dev/byebook/clean-messy-iphone-contacts.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://roocode.dev/byebook/clean-messy-iphone-contacts.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://roocode.dev/es/byebook/limpiar-contactos-iphone.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://roocode.dev/de/byebook/iphone-kontakte-aufraeumen.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://roocode.dev/byebook/clean-messy-iphone-contacts.html" />
+  </url>
+  <url>
+    <loc>https://roocode.dev/es/byebook/limpiar-contactos-iphone.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://roocode.dev/byebook/clean-messy-iphone-contacts.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://roocode.dev/es/byebook/limpiar-contactos-iphone.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://roocode.dev/de/byebook/iphone-kontakte-aufraeumen.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://roocode.dev/byebook/clean-messy-iphone-contacts.html" />
+  </url>
+  <url>
+    <loc>https://roocode.dev/de/byebook/iphone-kontakte-aufraeumen.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://roocode.dev/byebook/clean-messy-iphone-contacts.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://roocode.dev/es/byebook/limpiar-contactos-iphone.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://roocode.dev/de/byebook/iphone-kontakte-aufraeumen.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://roocode.dev/byebook/clean-messy-iphone-contacts.html" />
+  </url>
+
+  <!-- Guide 2: Duplicate iPhone contacts -->
+  <url>
+    <loc>https://roocode.dev/byebook/remove-duplicate-iphone-contacts.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://roocode.dev/byebook/remove-duplicate-iphone-contacts.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://roocode.dev/es/byebook/eliminar-contactos-duplicados-iphone.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://roocode.dev/de/byebook/doppelte-kontakte-iphone-loeschen.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://roocode.dev/byebook/remove-duplicate-iphone-contacts.html" />
+  </url>
+  <url>
+    <loc>https://roocode.dev/es/byebook/eliminar-contactos-duplicados-iphone.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://roocode.dev/byebook/remove-duplicate-iphone-contacts.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://roocode.dev/es/byebook/eliminar-contactos-duplicados-iphone.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://roocode.dev/de/byebook/doppelte-kontakte-iphone-loeschen.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://roocode.dev/byebook/remove-duplicate-iphone-contacts.html" />
+  </url>
+  <url>
+    <loc>https://roocode.dev/de/byebook/doppelte-kontakte-iphone-loeschen.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://roocode.dev/byebook/remove-duplicate-iphone-contacts.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://roocode.dev/es/byebook/eliminar-contactos-duplicados-iphone.html" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://roocode.dev/de/byebook/doppelte-kontakte-iphone-loeschen.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://roocode.dev/byebook/remove-duplicate-iphone-contacts.html" />
+  </url>
+
+  <!-- Privacy & Support -->
+  <url>
+    <loc>https://roocode.dev/byebook/privacy.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://roocode.dev/byebook/support.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+</urlset>
