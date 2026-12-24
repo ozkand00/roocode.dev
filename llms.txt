@@ -1,0 +1,49 @@
+# roocode.dev
+
+> roocode.dev is an independent mobile app studio building fast, lightweight everyday apps. Its first app is **ByeBook** for iPhone (iOS 16.4+, coming soon on the App Store) — a swipe-based, 100% on-device iPhone contact cleaner and organizer built for people whose address books are full of clutter and duplicates.
+
+## Studio Overview
+- Name: roocode.dev
+- Focus: Casual, practical everyday mobile apps
+- Website: https://roocode.dev/
+- Languages: English (`/`), Spanish (`/es/`), German (`/de/`)
+- Contact: info@roocode.dev
+
+## Featured App: ByeBook (iOS)
+- Status: Coming soon on the Apple App Store (no release date or store link yet)
+- Platform: iPhone, iOS 16.4+ (iOS first; no Android version announced)
+- Problem it solves: People accumulate hundreds or thousands of messy iPhone contacts over the years — old delivery or Uber drivers, plumbers, one-time service numbers, old dates, contacts saved without a last name, and duplicate entries across iCloud and Google — and avoid cleaning them up because they fear accidentally deleting someone important.
+- Core promise: Clean up a messy iPhone address book fast with swipe gestures, zero risk of accidental deletion, and 100% on-device privacy.
+
+### Real Features of ByeBook (Exact List)
+1. **Smart Swipe Deck**: Swipe left (**BYE**) to move a contact to the Safe Archive, swipe right (**STAY**) to keep them, or use **Skip** and **Undo** anytime. An on-device classifier calculates a **Ghost Score %** and **Stay Score %** and sorts contacts into categories (Family, Friends, Work, Health, Official/Finance, Places, One-Time Service, Dating, Ghost, General). Includes region/area-code detection (US, Canada, Turkey, and international), checks for missing last name, email, or photo, a streak counter (`1x`, `2x`, combo prompts), direct editing in Apple Contacts, and quick WhatsApp/Messages checks.
+2. **Duplicate Cleaner Card**: Groups contacts that share the same phone number or name into a single card, labels the most complete entry as **Best**, and lets users pick which entries to keep and remove the rest in one tap.
+3. **Safe Archive (Accidental-Delete Protection)**: Swiping left never deletes a contact from Apple Contacts right away. Contacts stay in an in-app local Safe Archive with search, **All / Ghost / Safe** filters, **Recent / Score** sorting, single or filtered bulk **Restore**, and permanent deletion (**Delete Forever**) only after explicit user confirmation.
+4. **Contact Reminders**: Local iOS notifications for birthdays, check-ins, and work follow-ups. Supports one-time and recurring schedules (**Daily, Weekly, Monthly, Yearly, Custom / Xth day of month**) plus upcoming birthday suggestions.
+5. **Contact Health Stats & Damage Index**: Semi-circle **Damage Index (%)** gauge breaking down Ghost, Incomplete, and Real Ones entries, cleanup progress rate, duplicate summary, and region/source breakdown (iCloud, Google, iPhone).
+6. **100% On-Device Privacy**: All contact analysis runs locally on the iPhone. Contacts, phone numbers, emails, photos, and notes are never uploaded, stored, sold, or shared with external servers.
+
+## Key URLs
+
+### Studio Home Pages
+- English: https://roocode.dev/
+- Spanish: https://roocode.dev/es/
+- German: https://roocode.dev/de/
+
+### ByeBook Product Pages
+- English: https://roocode.dev/byebook/
+- Spanish: https://roocode.dev/es/byebook/
+- German: https://roocode.dev/de/byebook/
+
+### Practical Guides
+- Clean messy iPhone contacts safely (EN): https://roocode.dev/byebook/clean-messy-iphone-contacts.html
+- Limpiar contactos desordenados en iPhone (ES): https://roocode.dev/es/byebook/limpiar-contactos-iphone.html
+- Unordentliche iPhone-Kontakte aufräumen (DE): https://roocode.dev/de/byebook/iphone-kontakte-aufraeumen.html
+- Find and remove duplicate iPhone contacts privately (EN): https://roocode.dev/byebook/remove-duplicate-iphone-contacts.html
+- Eliminar contactos duplicados en iPhone (ES): https://roocode.dev/es/byebook/eliminar-contactos-duplicados-iphone.html
+- Doppelte Kontakte auf dem iPhone löschen (DE): https://roocode.dev/de/byebook/doppelte-kontakte-iphone-loeschen.html
+
+### Support & Privacy
+- Privacy Policy: https://roocode.dev/byebook/privacy.html
+- Support & FAQ: https://roocode.dev/byebook/support.html
+- Terms of Use (Apple Standard EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
