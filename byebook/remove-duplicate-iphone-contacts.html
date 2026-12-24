@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>How to Find and Remove Duplicate Contacts on iPhone Privately | ByeBook</title>
+  <meta name="description" content="Learn why duplicate contacts keep piling up across iCloud, Google, and old phone imports — and how to clean them up privately on your iPhone without uploading your address book." />
+  <link rel="canonical" href="https://roocode.dev/byebook/remove-duplicate-iphone-contacts.html" />
+  <link rel="alternate" hreflang="en" href="https://roocode.dev/byebook/remove-duplicate-iphone-contacts.html" />
+  <link rel="alternate" hreflang="es" href="https://roocode.dev/es/byebook/eliminar-contactos-duplicados-iphone.html" />
+  <link rel="alternate" hreflang="de" href="https://roocode.dev/de/byebook/doppelte-kontakte-iphone-loeschen.html" />
+  <link rel="alternate" hreflang="x-default" href="https://roocode.dev/byebook/remove-duplicate-iphone-contacts.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="roocode.dev" />
+  <meta property="og:title" content="How to Find and Remove Duplicate Contacts on iPhone Privately" />
+  <meta property="og:description" content="Why duplicate iPhone contacts happen, what Apple's built-in merge misses, and how to remove extras 100% locally on your device." />
+  <meta property="og:url" content="https://roocode.dev/byebook/remove-duplicate-iphone-contacts.html" />
+  <meta property="og:image" content="https://roocode.dev/byebook/og-byebook.png" />
+  <meta property="og:locale" content="en_US" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Remove Duplicate Contacts on iPhone Privately" />
+  <meta name="twitter:description" content="Fix duplicate iCloud, Google, and iPhone contacts without uploading your address book." />
+  <meta name="twitter:image" content="https://roocode.dev/byebook/og-byebook.png" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "How to Find and Remove Duplicate Contacts on iPhone Privately",
+        "description": "Why duplicate contacts build up across iCloud, Google, and SIM imports, and how to clean them up privately on your iPhone.",
+        "datePublished": "2026-12-25",
+        "dateModified": "2026-12-25",
+        "inLanguage": "en",
+        "author": { "@type": "Organization", "name": "roocode.dev", "url": "https://roocode.dev/" },
+        "publisher": { "@type": "Organization", "name": "roocode.dev", "logo": { "@type": "ImageObject", "url": "https://roocode.dev/og-image.png" } },
+        "mainEntityOfPage": "https://roocode.dev/byebook/remove-duplicate-iphone-contacts.html",
+        "image": "https://roocode.dev/byebook/og-byebook.png"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "roocode.dev", "item": "https://roocode.dev/" },
+          { "@type": "ListItem", "position": 2, "name": "ByeBook", "item": "https://roocode.dev/byebook/" },
+          { "@type": "ListItem", "position": 3, "name": "Remove Duplicate iPhone Contacts", "item": "https://roocode.dev/byebook/remove-duplicate-iphone-contacts.html" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why did my iPhone suddenly get duplicate contacts?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Usually it happens after switching phones, turning on both iCloud and Google contact sync at the same time, or importing a SIM or vCard file that already existed in another account." }
+          },
+          {
+            "@type": "Question",
+            "name": "Does iOS find duplicate contacts that have different names but the same number?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Apple's built-in Duplicates Found tool focuses mainly on matching names. Entries with the same phone number stored under slightly different names often slip through, which is why ByeBook groups matches by both phone number and name." }
+          },
+          {
+            "@type": "Question",
+            "name": "Should I grant full or limited contact access when scanning for duplicates?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Duplicate detection needs to compare cards against each other, so on iOS 18+ you should choose Share All Contacts for complete results. With ByeBook, that scan stays 100% on your iPhone." }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { color-scheme: dark; --bg: #0C0E13; --card: #141821; --border: rgba(255, 255, 255, 0.1); --text: #F8FAFC; --muted: #9AA6B8; --subtle: #64748B; --lime: #D9FF00; --green: #36D876; --purple: #A855F7; --serif: "Playfair Display", Georgia, serif; --sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: var(--sans); background: var(--bg); color: var(--text); line-height: 1.75; -webkit-font-smoothing: antialiased; }
+    .container { max-width: 780px; margin: 0 auto; padding: 0 22px; }
+    .topbar { position: sticky; top: 0; z-index: 40; background: rgba(12, 14, 19, 0.9); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border); }
+    .nav { height: 64px; display: flex; align-items: center; justify-content: space-between; gap: 14px; max-width: 1080px; margin: 0 auto; padding: 0 22px; }
+    .brand { text-decoration: none; color: var(--text); font-weight: 800; font-size: 15px; letter-spacing: 0.06em; text-transform: uppercase; }
+    .brand span { color: var(--green); }
+    .nav-right { display: flex; align-items: center; gap: 16px; font-size: 12px; }
+    .nav-right a { color: var(--muted); text-decoration: none; }
+    .lang strong { color: var(--lime); }
+    article { padding: 52px 0 68px; }
+    .crumb { font-size: 12px; color: var(--subtle); margin-bottom: 18px; }
+    .crumb a { color: var(--muted); text-decoration: none; }
+    h1 { margin: 0 0 16px; font-family: var(--serif); font-size: clamp(30px, 4.6vw, 44px); line-height: 1.16; }
+    .meta { font-size: 13px; color: var(--subtle); margin-bottom: 28px; }
+    .intro { font-size: 17px; color: #CBD5E1; margin-bottom: 28px; }
+    h2 { margin: 38px 0 12px; font-family: var(--serif); font-size: 26px; line-height: 1.25; }
+    p, li { color: #B4C0D0; font-size: 15.5px; }
+    ul { padding-left: 22px; }
+    li { margin-bottom: 8px; }
+    .callout { margin: 32px 0; padding: 26px; background: var(--card); border: 1px solid rgba(168, 85, 247, 0.38); border-radius: 18px; }
+    .callout h3 { margin: 0 0 8px; color: var(--purple); }
+    .callout a { display: inline-block; margin-top: 10px; padding: 10px 20px; border-radius: 999px; background: var(--lime); color: #0C0E13; font-weight: 700; font-size: 13px; text-decoration: none; }
+    .faq { margin-top: 42px; padding-top: 28px; border-top: 1px solid var(--border); }
+    .faq-item { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 18px 22px; margin-bottom: 12px; }
+    .faq-item h3 { margin: 0 0 6px; font-size: 16px; color: var(--text); }
+    .faq-item p { margin: 0; font-size: 14.5px; }
+    footer { border-top: 1px solid var(--border); padding: 28px 0 42px; font-size: 13px; color: var(--subtle); }
+    footer a { color: var(--muted); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="nav">
+      <a class="brand" href="../">ROOCODE<span>.</span>DEV</a>
+      <div class="nav-right">
+        <a href="./">ByeBook</a>
+        <span class="lang">
+          <strong>EN</strong> &middot;
+          <a href="../es/byebook/eliminar-contactos-duplicados-iphone.html" hreflang="es">ES</a> &middot;
+          <a href="../de/byebook/doppelte-kontakte-iphone-loeschen.html" hreflang="de">DE</a>
+        </span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <article>
+      <div class="crumb"><a href="../">roocode.dev</a> / <a href="./">ByeBook</a> / Guide</div>
+      <h1>How to Find and Remove Duplicate Contacts on iPhone Privately</h1>
+      <div class="meta">Updated December 25, 2026 &middot; 4 min read &middot; By roocode.dev</div>
+
+      <p class="intro">
+        You search for one friend and three identical results pop up — one with their email, one with an old landline, and one with just a mobile number. Duplicate contacts rarely appear all at once; they sneak in slowly every time you switch phones or turn on a new cloud sync.
+      </p>
+
+      <h2>Why duplicate contacts keep coming back</h2>
+      <ul>
+        <li><strong>Two cloud accounts syncing together:</strong> Running both iCloud and Google Contacts on the same iPhone creates separate copies of the same person.</li>
+        <li><strong>Phone migrations and SIM imports:</strong> Moving from Android to iPhone (or restoring an old backup) often imports cards that already lived in iCloud.</li>
+        <li><strong>Different naming habits:</strong> Saving the same number once as "Maya" and later as "Maya Design" hides the duplicate from a simple name search.</li>
+      </ul>
+
+      <h2>Step 1: Set one default account before cleaning</h2>
+      <p>
+        Before deleting duplicates, pick one home for new contacts so the problem doesn't restart next week. Open <strong>Settings &rarr; Apps &rarr; Contacts &rarr; Default Account</strong> and choose a single account (most iPhone users pick <strong>iCloud</strong>).
+      </p>
+
+      <h2>Step 2: Try Apple's built-in duplicate banner</h2>
+      <p>
+        Open the Contacts app and look right beneath your own contact card. If Apple detects exact name duplicates, you'll see a <strong>View Duplicates</strong> option. It works well for quick identical cards, and you can merge items one by one or together.
+      </p>
+
+      <h2>Step 3: Catch the duplicates Apple misses — without uploading your list</h2>
+      <p>
+        Many older "duplicate cleaner" apps ask to export or sync your contacts to an external server. There is no good reason to send every friend's phone number, family member's address, and private note to a third party just to compare strings.
+      </p>
+      <p>
+        In <strong>ByeBook</strong> (coming soon for iOS 16.4+), duplicate matching happens strictly on your iPhone:
+      </p>
+      <ul>
+        <li><strong>Grouped Duplicate Cleaner Cards:</strong> Contacts sharing either the same <strong>phone number</strong> or the same <strong>name</strong> appear together on one clean card.</li>
+        <li><strong>Best recommendation badge:</strong> ByeBook marks the most complete record as <strong>Best</strong> so you don't accidentally keep an empty card and lose someone's email or birthday.</li>
+        <li><strong>One-tap cleanup &amp; source insight:</strong> Pick what to keep, remove the extras in one tap, and inspect your contact sources (<strong>iCloud / Google / iPhone</strong>) inside the stats view.</li>
+      </ul>
+
+      <div class="callout">
+        <h3>Clean duplicates privately with ByeBook</h3>
+        <p style="margin: 0; color: #CBD5E1; font-size: 14.5px;">
+          Built for iPhone (iOS 16.4+). Group duplicates by phone number or name, keep the Best card, and process 100% of your contacts locally on your device.
+        </p>
+        <a href="./">Explore ByeBook &rarr;</a>
+      </div>
+
+      <section class="faq">
+        <h2>Quick FAQ</h2>
+        <div class="faq-item">
+          <h3>Why did my iPhone suddenly get duplicate contacts?</h3>
+          <p>Usually it happens after switching phones, turning on both iCloud and Google contact sync at the same time, or importing a SIM or vCard file that already existed in another account.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Does iOS find duplicate contacts that have different names but the same number?</h3>
+          <p>Apple's built-in Duplicates Found tool focuses mainly on matching names. Entries with the same phone number stored under slightly different names often slip through, which is why ByeBook groups matches by both phone number and name.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Should I grant full or limited contact access when scanning for duplicates?</h3>
+          <p>Duplicate detection needs to compare cards against each other, so on iOS 18+ you should choose Share All Contacts for complete results. With ByeBook, that scan stays 100% on your iPhone.</p>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <footer class="container">
+    <div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:12px;">
+      <span>&copy; 2026 <a href="../">roocode.dev</a></span>
+      <span style="display:flex; gap:16px;">
+        <a href="./clean-messy-iphone-contacts.html">Cleanup Guide</a>
+        <a href="./privacy.html">Privacy</a>
+        <a href="./support.html">Support</a>
+      </span>
+    </div>
+  </footer>
+</body>
+</html>
