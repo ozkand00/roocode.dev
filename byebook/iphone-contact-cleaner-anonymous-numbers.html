@@ -79,7 +79,7 @@
             "name": "Can an iPhone contact cleaner remove anonymous numbers without deleting real contacts?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes, when there is a safety step in between. In ByeBook, swiping left moves a suspicious or unnamed entry into the Safe Archive first from Apple Contacts. You can check it later and only confirm Delete Forever when you are sure."
+              "text": "Yes. In ByeBook, a left swipe moves a suspicious card into Safe Archive instead of deleting it from Apple Contacts immediately. You can check or restore it later, and tap Delete Forever only when ready."
             }
           },
           {
@@ -87,7 +87,7 @@
             "name": "Does ByeBook need internet access to scan my contacts?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. Scanning, scoring, categories, and duplicate checks happens locally on your iPhone without any cloud call. Your contacts are never uploaded at any point."
+              "text": "No. Scanning, scoring, and duplicate checks happen on your iPhone without cloud calls. Contacts are never sent anywhere."
             }
           },
           {
@@ -95,7 +95,7 @@
             "name": "What happens after I clean up the clutter?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Once old entries are archived or removed, the Stats screen updates your cleanup progress and Damage Index (along with iCloud, Google, and iPhone sources), and you can set local iOS reminders for birthdays or follow-ups."
+              "text": "Once done, the Stats tab updates cleanup progress and Damage Index automatically, and you can set reminders for birthdays or check-ins."
             }
           }
         ]
@@ -154,46 +154,46 @@
       <div class="meta">December 25, 2026 &middot; 4 min read &middot; By roocode.dev</div>
 
       <p class="intro">
-        Open your iPhone Contacts and notice how many entries you barely recognize right now. There is &ldquo;John New,&rdquo; some entry named &ldquo;Courier,&rdquo; a plumber&rsquo;s cell, and anonymous entries missing every detail except a phone number. That kind of noise builds up slowly until searching your own phone takes longer than it should.
+        Scroll down iPhone Contacts and count how many entries make no sense anymore. You saved &ldquo;John New,&rdquo; a card called &ldquo;Courier,&rdquo; an AC repair guy, and entries missing last names. That noise grows until finding a real person feels annoying.
       </p>
 
       <h2>Where anonymous and useless entries come from</h2>
       <p>
-        Nobody sets out to wreck their address book. It sneaks in one call at a time:
+        Nobody ruins an address book in one day. It creeps in slowly:
       </p>
       <ul>
-        <li><strong>Quick saves:</strong> You save &ldquo;Alex Door&rdquo; or &ldquo;Taxi&rdquo; to coordinate a delivery and never delete it again.</li>
-        <li><strong>Missing context:</strong> Bare numbers with no surname means nothing a year later.</li>
-        <li><strong>Leftover syncs:</strong> Importing an old backup or SIM card keeps alive numbers from years ago.</li>
+        <li><strong>Quick saves:</strong> You add &ldquo;Alex Door&rdquo; or &ldquo;Taxi&rdquo; once to finish one delivery and rarely open it again.</li>
+        <li><strong>Missing context:</strong> A first name alone with no surname or email looks odd six months later when you search.</li>
+        <li><strong>Old accounts:</strong> Importing a SIM or backup keeps numbers you forgot existed from older phones.</li>
       </ul>
 
       <h2>Why people keep putting off cleaning Apple Contacts</h2>
       <p>
-        Deleting contacts by hand gets annoying fast on the phone. Every time you open the card, tap Edit, scroll, tap Delete Contact, and confirm again. On top of that, people stop halfway because one careless tap wipes out a number they still need by mistake.
+        Using the list view alone gets old. For each entry you open the card, hit Edit, scroll down, tap Delete, and confirm again. Also, ordinary users stop halfway because one careless tap deletes a number they need next month.
       </p>
 
       <h2>What ByeBook actually changes in practice</h2>
       <p>
-        When we built <strong>ByeBook</strong> as an iPhone contact cleaner focused on one practical outcome: turning a dreaded chore into something you can actually finish.
+        We built <strong>ByeBook</strong> to clean iPhone contacts simply: finish cleanup fast without uploading private numbers to a remote server.
       </p>
       <ul>
-        <li><strong>A pause before permanent deletion:</strong> Swiping left moves old numbers into a <strong>Safe Archive</strong> before touching Apple Contacts. You can search, filter, restore one entry or a whole list later, and confirm permanent deletion with <strong>Delete Forever</strong>.</li>
-        <li><strong>Faster sorting on long lists:</strong> Instead of scrolling through hundreds of names, you swipe left or right quickly. Skip and Undo stay available.</li>
-        <li><strong>Clues calculated on your phone:</strong> ByeBook flags incomplete cards, reads area codes, and shows whether a card looks worth keeping.</li>
-        <li><strong>Quick verification before deciding:</strong> Not sure who &ldquo;Sam 2&rdquo; is? Jump straight to WhatsApp or Messages before choosing.</li>
-        <li><strong>Matching by number and name:</strong> Unlike basic name-only matching, ByeBook stacks duplicates by BOTH phone number and name, marks the fullest record as <strong>Best</strong>, and lets you clear the spare copies.</li>
-        <li><strong>Staying private:</strong> All analysis runs locally on iOS. No server receives your contacts, and we never sell or share them.</li>
+        <li><strong>Safe Archive:</strong> A left swipe moves anonymous or old numbers into <strong>Safe Archive</strong> instead of erasing them. You can search, filter, restore later, and confirm with <strong>Delete Forever</strong> when ready.</li>
+        <li><strong>Faster sorting:</strong> Skip constant Edit taps through hundreds of names. Swipe left or right, and Skip and Undo stay ready.</li>
+        <li><strong>Local clues:</strong> ByeBook flags incomplete entries missing last names, emails, or photos, reads regions, and estimates whether a card seems forgotten or active.</li>
+        <li><strong>Quick check:</strong> Mystery card? Jump to WhatsApp or Messages before deciding.</li>
+        <li><strong>Number and name:</strong> Beyond Apple&rsquo;s check, ByeBook groups duplicates by BOTH number and name, marks the fullest card as <strong>Best</strong>, and removes leftovers.</li>
+        <li><strong>On-device:</strong> Nothing gets uploaded. No server sees your contacts at any time.</li>
       </ul>
 
       <h2>Where a contact cleaner helps most (and where it does not)</h2>
       <p>
-        ByeBook helps most when your phone holds hundreds of anonymous entries and forgotten contacts. On the other hand, for a tiny 30-person address book, Apple&rsquo;s built-in app is plenty. And on iOS 18+, full duplicate scanning needs <strong>Share All Contacts</strong> rather than picking just a few names.
+        ByeBook helps most when you have hundreds of anonymous entries. For a tiny 30-person list, Apple&rsquo;s normal app is plenty. On iOS 18+, full duplicate matching requires <strong>Share All Contacts</strong>.
       </p>
 
       <div class="callout">
         <h3>Try ByeBook when it launches on iOS</h3>
         <p style="margin: 0; color: #CBD5E1; font-size: 14.5px;">
-          Built for iPhone (iOS 16.4+). Swipe through clutter, archive safely, catch duplicates by number and name, and keep everything private on your device.
+          Built for iPhone (iOS 16.4+). Swipe clutter fast, use Safe Archive first, match duplicates, and leave everything on the phone.
         </p>
         <a href="./">Explore ByeBook &rarr;</a>
       </div>
@@ -202,15 +202,15 @@
         <h2>Quick FAQ</h2>
         <div class="faq-item">
           <h3>Can an iPhone contact cleaner remove anonymous numbers without deleting real contacts?</h3>
-          <p>Yes, when there is a safety step in between. In ByeBook, swiping left moves a suspicious or unnamed entry into the Safe Archive first from Apple Contacts. You can check it later and only confirm Delete Forever when you are sure.</p>
+          <p>Yes. In ByeBook, a left swipe moves a suspicious card into Safe Archive instead of deleting it from Apple Contacts immediately. You can check or restore it later, and tap Delete Forever only when ready.</p>
         </div>
         <div class="faq-item">
           <h3>Does ByeBook need internet access to scan my contacts?</h3>
-          <p>No. Scanning, scoring, categories, and duplicate checks happens locally on your iPhone without any cloud call. Your contacts are never uploaded at any point.</p>
+          <p>No. Scanning, scoring, and duplicate checks happen on your iPhone without cloud calls. Contacts are never sent anywhere.</p>
         </div>
         <div class="faq-item">
           <h3>What happens after I clean up the clutter?</h3>
-          <p>Once old entries are archived or removed, the Stats screen updates your cleanup progress and Damage Index (along with iCloud, Google, and iPhone sources), and you can set local iOS reminders for birthdays or follow-ups.</p>
+          <p>Once done, the Stats tab updates cleanup progress and Damage Index automatically, and you can set reminders for birthdays or check-ins.</p>
         </div>
       </section>
     </article>
