@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>ByeBook for iOS — Swipe to Clean Messy iPhone Contacts (100% On-Device)</title>
-  <meta name="description" content="Clean up messy iPhone contacts with fast swipe gestures. Safe Archive prevents accidental deletes, duplicate cards merge clutter in one tap, and 100% of analysis stays on your device. iOS 16.4+." />
+  <meta name="description" content="Clean up messy iPhone contacts by swiping. Safe Archive prevents accidental deletes, duplicate cards group matching entries together, and analysis stays on your device. iOS 16.4+." />
   <link rel="canonical" href="https://roocode.dev/byebook/" />
   <link rel="alternate" hreflang="en" href="https://roocode.dev/byebook/" />
   <link rel="alternate" hreflang="es" href="https://roocode.dev/es/byebook/" />
@@ -40,13 +40,13 @@
         "applicationCategory": "UtilitiesApplication",
         "url": "https://roocode.dev/byebook/",
         "image": "https://roocode.dev/byebook/og-byebook.png",
-        "description": "ByeBook is a 100% on-device iPhone contact cleaner and organizer built by roocode.dev. Swipe left to move clutter into a local Safe Archive, merge duplicates in one tap, set local contact reminders, and track address book health with Damage Index.",
+        "description": "ByeBook is a 100% on-device iPhone contact cleaner and organizer built by roocode.dev. Swipe left to move clutter into a local Safe Archive, group and remove duplicate contacts, set local reminders, and review contact health stats with Damage Index.",
         "featureList": [
-          "Smart Swipe Deck with BYE, STAY, Skip, Undo, Ghost Score %, Stay Score %, 10 categories, area-code detection, streak counter, Apple Contacts editing, and quick WhatsApp/Messages check",
-          "Duplicate Cleaner Card grouping matching numbers or names with a Best recommendation badge and one-tap cleanup",
-          "Safe Archive preventing accidental deletion with search, All/Ghost/Safe filters, Recent/Score sort, single/bulk Restore, and explicit Delete Forever confirmation",
-          "Contact Reminders with local iOS notifications (Daily, Weekly, Monthly, Yearly, Custom Xth day of month) and upcoming birthday suggestions",
-          "Contact Health Stats & semi-circle Damage Index (%) gauge with Ghost, Incomplete, and Real Ones breakdown plus iCloud/Google/iPhone source view",
+          "Smart Swipe Deck with BYE, STAY, Skip, Undo, on-device Ghost Score and Stay Score, category sorting, area-code detection, streak counter, Apple Contacts editing, and quick WhatsApp/Messages check",
+          "Duplicate Cleaner Card grouping matching numbers or names with a Best recommendation badge and combined cleanup",
+          "Safe Archive preventing accidental deletion with search, filters, sorting, single/bulk Restore, and explicit Delete Forever confirmation",
+          "Contact Reminders with local iOS notifications (daily, weekly, monthly, yearly, or a chosen day of the month) and upcoming birthday suggestions",
+          "Contact Health Stats & half-circle Damage Index gauge comparing forgotten or incomplete entries against active contacts, plus iCloud/Google/iPhone source view",
           "100% On-Device Privacy with zero contact data uploaded, stored, sold, or shared"
         ],
         "publisher": {
@@ -69,17 +69,17 @@
           {
             "@type": "Question",
             "name": "How does ByeBook stop accidental deletions?",
-            "acceptedAnswer": { "@type": "Answer", "text": "The left swipe does not delete anyone from Apple Contacts right away. Contact entries that you swipe left move into the Safe Archive inside the app, where you can search, filter by All, Ghost, or Safe, and restore one contact or several. Permanent deletion from Apple Contacts only happens after you select Delete Forever." }
+            "acceptedAnswer": { "@type": "Answer", "text": "The left swipe does not delete anyone from Apple Contacts right away. Contact entries that you swipe left move into the Safe Archive inside the app, where you can search, filter, and restore one contact or several. Permanent deletion from Apple Contacts only happens after you select Delete Forever." }
           },
           {
             "@type": "Question",
             "name": "Are my contacts uploaded to an external server?",
-            "acceptedAnswer": { "@type": "Answer", "text": "No. Scanning, Ghost Score and Stay Score calculation, categorization, and duplicate matching all run locally on your iPhone. Phone numbers, emails, photos, and notes are never uploaded, stored on outside servers, sold, or shared." }
+            "acceptedAnswer": { "@type": "Answer", "text": "No. Scanning, scoring, categorization, and duplicate matching all run locally on your iPhone. Phone numbers, emails, photos, and notes are never uploaded, stored on outside servers, sold, or shared." }
           },
           {
             "@type": "Question",
             "name": "Can ByeBook find duplicates from both iCloud and Google?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Yes. Duplicate matching requires cross-card comparison, so on iOS 18+ it is recommended to choose Share All Contacts. ByeBook groups records with the same phone number or the same name into one card, marks the most complete record as Best, and removes extras after you confirm." }
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. Duplicate matching requires cross-card comparison, so on iOS 18+ it is recommended to choose Share All Contacts. ByeBook groups records with the same phone number or the same name into one card, marks the most complete record as Best, and removes extras only after you confirm." }
           },
           {
             "@type": "Question",
@@ -88,8 +88,8 @@
           },
           {
             "@type": "Question",
-            "name": "What are Damage Index and Ghost Score?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Damage Index is a semi-circle meter showing the mix of Ghost, Incomplete, and Real Ones contacts in your address book. Ghost Score % and Stay Score % are calculated locally on each card using clues like missing last names, emails, or photos and category signals." }
+            "name": "What do the contact stats and scores show?",
+            "acceptedAnswer": { "@type": "Answer", "text": "On each card, ByeBook estimates locally whether a number looks like a forgotten entry or someone worth keeping (shown as Ghost Score and Stay Score), using details such as missing last names, emails, or photos. In the Stats view, a half-circle Damage Index meter compares forgotten or half-filled records against active contacts." }
           },
           {
             "@type": "Question",
@@ -263,10 +263,10 @@
             <span class="chip pink">Swipe Deck</span>
             <h3>Smart Swipe Deck</h3>
             <p>
-              Going through 1,500 names inside Apple&rsquo;s normal list view gets tiring quickly because you have to open each card, tap Edit, scroll down, and confirm Delete. ByeBook shows only one contact card at a time so you can swipe left for BYE or swipe right to keep the person. Skip and Undo are always available if you hesitate.
+              Going through 1,500 names inside Apple&rsquo;s normal list view gets tiring because you have to open each card, tap Edit, scroll down, and confirm Delete. ByeBook shows one card at a time so you can swipe left for BYE or right to keep the person, with Skip and Undo available whenever you hesitate.
             </p>
             <p>
-              On your device, ByeBook calculates a Ghost Score % and Stay Score % and assigns one of 10 categories (Family, Friends, Work, Health, Official/Finance, Places, One-Time Service, Dating, Ghost, or General). It reads area codes for the US, Canada, Turkey, and other countries, checks for missing last names, emails, or photos, and tracks a streak counter (<code>1x</code>, <code>2x</code>, combo prompts). If you do not remember a contact, you can open Apple Contacts to edit the card or check WhatsApp and Messages before deciding.
+              Your phone estimates locally whether a number looks forgotten or still worth keeping (labeled as Ghost Score and Stay Score in the app) and sorts cards into groups like family, work, health, or one-time services. It also notices area codes for the US, Canada, Turkey, and other countries, flags missing last names, emails, or photos, and keeps a small streak counter (<code>1x</code>, <code>2x</code>) as you go. If you cannot place a number, you can open Apple Contacts to edit it or check WhatsApp and Messages before deciding.
             </p>
           </article>
 
@@ -277,8 +277,8 @@
               Although Apple&rsquo;s native Duplicates Found tool catches identical names, entries with the same phone number stored under slightly different names often remain separate. ByeBook groups duplicates by BOTH phone number and name inside a single card.
             </p>
             <ul>
-              <li>The most complete card is highlighted with a Best label so important fields stay intact.</li>
-              <li>You select which records to keep and clear the extra copies with one tap.</li>
+              <li>The most complete entry gets marked as Best so important fields like emails or birthdays stay intact.</li>
+              <li>You choose which copy to keep and delete the leftover entries together.</li>
             </ul>
             <p style="margin-top: 10px; font-size: 13.5px;">
               Note: On iOS 18+, duplicate matching needs cross-card access, so choosing <strong>Share All Contacts</strong> gives complete results.
@@ -292,7 +292,7 @@
               The main reason users put off cleaning their address book is doubting themselves after deleting a name. Because of that, a left swipe in ByeBook does not immediately delete the record from Apple Contacts.
             </p>
             <p>
-              Archived entries stay stored locally inside the app, where you can search by name, filter by All, Ghost, or Safe, and sort by Recent or Score. When you realize a contact should stay, Restore works for a single person or for the whole filtered list. A contact is only removed permanently from Apple Contacts once you confirm <strong>Delete Forever</strong>.
+              Entries you swipe left stay inside a local archive in the app, where you can search by name, filter by All, Ghost, or Safe, and sort by Recent or Score. When you realize a contact should stay, Restore brings back either one person or the whole filtered list. Permanent deletion only happens after you select <strong>Delete Forever</strong>.
             </p>
           </article>
 
@@ -303,8 +303,8 @@
               After clearing old numbers, ByeBook also lets you schedule local iOS notifications for birthdays, check-in calls, or work follow-ups. Upcoming birthdays already saved in your contacts appear as suggestions.
             </p>
             <ul>
-              <li>One-time reminder on a chosen date and time.</li>
-              <li>Repeating schedules: Daily, Weekly, Monthly, Yearly, or Custom (for example, on the Xth day of the month).</li>
+              <li>Set a one-time reminder for a specific date and time.</li>
+              <li>Repeat daily, weekly, monthly, yearly, or on a chosen day of the month.</li>
             </ul>
           </article>
 
@@ -312,7 +312,7 @@
             <span class="chip lime">Insights</span>
             <h3>Contact Health Stats &amp; Damage Index</h3>
             <p>
-              Inside the Stats view you get a semi-circle Damage Index (%) gauge dividing your address book into Ghost, Incomplete, and Real Ones entries. It also shows your overall cleanup progress, a duplicate summary, region distribution, and which account sources feed your phone (iCloud, Google, or iPhone local storage).
+              Inside the Stats view, a half-circle meter called Damage Index shows how many entries look forgotten or half-filled compared to the people you actually contact. As you sort through cards, it updates your cleanup progress, shows remaining duplicates, breaks down regions, and lists which accounts feed your phone (iCloud, Google, or local iPhone storage).
             </p>
           </article>
         </div>
@@ -341,23 +341,23 @@
         <div class="faq-list">
           <article class="faq-item">
             <h3>How does ByeBook stop accidental deletions?</h3>
-            <p>The left swipe does not delete anyone from Apple Contacts right away. Contact entries that you swipe left move into the Safe Archive inside the app, where you can search, filter by All, Ghost, or Safe, and restore one contact or several. Permanent deletion from Apple Contacts only happens after you select Delete Forever.</p>
+            <p>The left swipe does not delete anyone from Apple Contacts right away. Contact entries that you swipe left move into the Safe Archive inside the app, where you can search, filter, and restore one contact or several. Permanent deletion from Apple Contacts only happens after you select Delete Forever.</p>
           </article>
           <article class="faq-item">
             <h3>Are my contacts uploaded to an external server?</h3>
-            <p>No. Scanning, Ghost Score and Stay Score calculation, categorization, and duplicate matching all run locally on your iPhone. Phone numbers, emails, photos, and notes are never uploaded, stored on outside servers, sold, or shared.</p>
+            <p>No. Scanning, scoring, categorization, and duplicate matching all run locally on your iPhone. Phone numbers, emails, photos, and notes are never uploaded, stored on outside servers, sold, or shared.</p>
           </article>
           <article class="faq-item">
             <h3>Can ByeBook find duplicates from both iCloud and Google?</h3>
-            <p>Yes. Duplicate matching requires cross-card comparison, so on iOS 18+ it is recommended to choose Share All Contacts. ByeBook groups records with the same phone number or the same name into one card, marks the most complete record as Best, and removes extras after you confirm.</p>
+            <p>Yes. Duplicate matching requires cross-card comparison, so on iOS 18+ it is recommended to choose Share All Contacts. ByeBook groups records with the same phone number or the same name into one card, marks the most complete record as Best, and removes extras only after you confirm.</p>
           </article>
           <article class="faq-item">
             <h3>Which iOS version is required for ByeBook?</h3>
             <p>ByeBook requires an iPhone running iOS 16.4 or later. The initial release will be on the Apple App Store.</p>
           </article>
           <article class="faq-item">
-            <h3>What are Damage Index and Ghost Score?</h3>
-            <p>Damage Index is a semi-circle meter showing the mix of Ghost, Incomplete, and Real Ones contacts in your address book. Ghost Score % and Stay Score % are calculated locally on each card using clues like missing last names, emails, or photos and category signals.</p>
+            <h3>What do the contact stats and scores show?</h3>
+            <p>On each card, ByeBook estimates locally whether a number looks like a forgotten entry or someone worth keeping (shown as Ghost Score and Stay Score), using details such as missing last names, emails, or photos. In the Stats view, a half-circle Damage Index meter compares forgotten or half-filled records against active contacts.</p>
           </article>
           <article class="faq-item">
             <h3>Is ByeBook available on Android?</h3>
