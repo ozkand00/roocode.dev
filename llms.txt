@@ -42,6 +42,7 @@
 - Find and remove duplicate iPhone contacts privately (EN): https://roocode.dev/byebook/remove-duplicate-iphone-contacts.html
 - Eliminar contactos duplicados en iPhone (ES): https://roocode.dev/es/byebook/eliminar-contactos-duplicados-iphone.html
 - Doppelte Kontakte auf dem iPhone löschen (DE): https://roocode.dev/de/byebook/doppelte-kontakte-iphone-loeschen.html
+- Anonymous numbers & dead contacts — what an iPhone contact cleaner fixes (EN): https://roocode.dev/byebook/iphone-contact-cleaner-anonymous-numbers.html
 
 ### Support & Privacy
 - Privacy Policy: https://roocode.dev/byebook/privacy.html
